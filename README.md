@@ -1,22 +1,22 @@
-![Nguyen Tran Gia Bao — Quantitative Researcher, Business Intelligence, Data Analytics and Data Science](./assets/masthead.png)
+[![Nguyen Tran Gia Bao · Business Intelligence and Data Analytics · SQL Server, Power BI and Python](assets/portfolio.png)](https://kunneaa.github.io/sales-intelligence-lab/)
 
-**I’m Bao, a quantitative researcher and Computer Science student at HCMUT.** I test financial time series in Python and build SQL Server models and Power BI dashboards for sales, inventory and finance.
+[**Open my sales dashboard ↗**](https://kunneaa.github.io/sales-intelligence-lab/) &nbsp; · &nbsp; [SQL model](https://github.com/Kunneaa/sales-intelligence-lab/blob/main/model.sql) &nbsp; · &nbsp; [Power BI measures](https://github.com/Kunneaa/sales-intelligence-lab/blob/main/measures.dax) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kunne/)
 
-[LinkedIn](https://www.linkedin.com/in/kunne/)  ·  [Quantitative research](https://github.com/Kunneaa/Kunneaa/tree/main/research)  ·  [Business intelligence](https://github.com/Kunneaa/Kunneaa/tree/main/operations)  ·  [Data science](https://github.com/Kunneaa/telecom-churn-prediction)
+I’m Bao, a Computer Science student at HCMUT. I build SQL Server models and Power BI reports for sales, inventory and finance. My first check on any dashboard is whether I can trace its numbers back to the original transactions.
 
-### Two decisions, two experiments
+### Why did the dashboard show $444,519 too much?
 
-<a href="https://github.com/Kunneaa/Kunneaa/tree/main/research"><img width="49%" src="./assets/timing.svg" alt="Python backtest on synthetic returns. The same-period rule looks positive in all four blocks. Using prior information, two blocks turn negative."></a> <a href="https://github.com/Kunneaa/Kunneaa/tree/main/retention"><img width="49%" src="./assets/allocation.svg" alt="SQL case study. The 0.47 threshold requires an estimated 5,723 calls and fits a 6,000-call budget."></a>
+In my [Sales Intelligence Lab](https://github.com/Kunneaa/sales-intelligence-lab), one join turns 2,542 orders into 4,065 lines. Summing the order amounts at that level overstates net sales by **59.3%**. I built a check that stops the report if the totals disagree with the ledger.
 
-In the [backtest](https://github.com/Kunneaa/Kunneaa/tree/main/research), removing one period of look-ahead turned two of four positive blocks negative. In the [retention case](https://github.com/Kunneaa/Kunneaa/tree/main/retention), a threshold of 0.47 would flag about **316 more eventual churners** than 0.50 and stay within the call budget.
+Try **Q4 → December**. Gross bookings went up, yet net sales fell. The refund figures explain why. You can change channels and inspect the monthly totals in the browser. All orders are synthetic.
 
-### Selected work
+### More decisions you can reproduce
 
-| Project | What to look for |
+| Question | What I tested |
 | --- | --- |
-| [Sales and inventory reporting](https://github.com/Kunneaa/Kunneaa/tree/main/operations#sales-reconciliation) | How a join can inflate a revenue figure, with a runnable SQLite example and a Power BI measure. |
-| [Retail forecasting](https://github.com/Kunneaa/Kunneaa/tree/main/operations#seven-day-forecast) | A seven-day sales baseline and a check for systematic underforecasting. |
-| [Telecom churn](https://github.com/Kunneaa/telecom-churn-prediction) | I explored **100,000 records** and built a pipeline to compare imputation, encoding, scaling and feature selection. |
-| [Paper ranking](https://github.com/Kunneaa/data-mining) | Our team prioritized **596 papers** for one researcher and placed **9th of 28 teams** on the private course leaderboard. |
-| [Risk-aware path planning](https://github.com/Kunneaa/risk-aware-path-planning) | How a prediction about another vehicle changes the route a simulated planner selects. |
-| [Vietnamese video search](https://github.com/Kunneaa/vietnamese-video-search) | Text-to-frame search across Vietnamese video archives with timestamp export. |
+| [Which customers fit a call budget?](https://github.com/Kunneaa/Kunneaa/tree/main/retention) | A SQL window function compares three batches under a 3,200-call limit. |
+| [Would last week have predicted this week?](https://github.com/Kunneaa/applied-analytics-demos#would-a-weekly-forecast-have-been-available-in-time) | A seven-day baseline evaluated over three consecutive windows. A test changes future sales to catch leakage. |
+| [How many units did the line produce per hour?](https://github.com/Kunneaa/applied-analytics-demos#four-more-checks) | The same shift yields 900 units per scheduled hour and 1,200 per running hour. |
+| [Can a backtest find a signal in noise?](https://github.com/Kunneaa/Kunneaa/tree/main/research) | A timing check on synthetic returns turns two of four positive blocks negative. |
+
+The examples use invented inputs. For a quick start, run [the Python scenarios](https://github.com/Kunneaa/applied-analytics-demos) with the standard library.

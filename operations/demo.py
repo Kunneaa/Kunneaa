@@ -1,9 +1,11 @@
 """Two independent teaching examples using invented numbers, Python 3."""
 import sqlite3
+from contextlib import closing
+from contextlib import closing
 
 
 def sales():
-    with sqlite3.connect(":memory:") as db:
+    with closing(sqlite3.connect(":memory:")) as db:
         db.executescript("""
             CREATE TABLE orders (id INTEGER PRIMARY KEY, amount INTEGER);
             CREATE TABLE lines (order_id INTEGER, units INTEGER);

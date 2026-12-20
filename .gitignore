@@ -1,0 +1,15 @@
+
+
+# Local builds and test output
+.coverage
+.coverage.*
+coverage/
+.pytest_cache/
+__pycache__/
+.env
+*.env
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+.DS_Store

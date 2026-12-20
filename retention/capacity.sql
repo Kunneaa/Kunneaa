@@ -1,36 +1,18 @@
--- Nguyen Tran Gia Bao
--- SQLite. Run with sqlite3 -header -column :memory: < capacity.sql
--- One row per threshold. Each row describes the same illustrative cohort.
--- Inputs from the published LightGBM holdout results and the always-positive baseline.
-WITH scenario(customers, churn_share, contact_limit) AS (
-    VALUES (10000, 0.4956, 6000)
+-- Invented, non-overlapping score bands. Each row adds to the higher scores.
+WITH capacity(limit_calls) AS (VALUES (3200)),
+bands(threshold, customers, churners) AS (
+  VALUES (0.80,1200,860), (0.60,1800,950), (0.40,2400,840)
 ),
-operating_points(threshold, model_precision, recall) AS (
-    VALUES (0.50, 0.6381, 0.6542),
-           (0.47, 0.6218, 0.7180),
-           (0.31, 0.5482, 0.9248)
-),
-expected AS (
-    SELECT threshold, model_precision, recall, contact_limit,
-           customers * churn_share * recall AS true_positives,
-           customers * churn_share * recall / model_precision AS contacts
-    FROM operating_points CROSS JOIN scenario
+lists AS (
+  SELECT threshold, SUM(customers) OVER w AS calls, SUM(churners) OVER w AS flagged
+  FROM bands WINDOW w AS (ORDER BY threshold DESC ROWS UNBOUNDED PRECEDING)
 ),
 ranked AS (
-    SELECT *,
-           ROW_NUMBER() OVER (
-               ORDER BY CASE WHEN contacts <= contact_limit THEN 0 ELSE 1 END,
-                        true_positives DESC, contacts ASC
-           ) AS priority
-    FROM expected
+  SELECT *, ROW_NUMBER() OVER (
+    ORDER BY (calls <= limit_calls) DESC, flagged DESC, calls ASC
+  ) AS priority FROM lists CROSS JOIN capacity
 )
-SELECT printf('%.2f', threshold) AS threshold,
-       CAST(ROUND(contacts) AS INTEGER) AS calls,
-       CAST(ROUND(true_positives) AS INTEGER) AS churners_flagged,
-       CAST(ROUND(contacts - true_positives) AS INTEGER) AS false_positives,
-       CAST(ROUND(contact_limit - contacts) AS INTEGER) AS capacity_left,
-       CASE WHEN contacts > contact_limit THEN 'Over capacity'
-            WHEN priority = 1 THEN 'Pilot'
-            ELSE 'Fits' END AS decision
-FROM ranked
-ORDER BY threshold DESC;
+SELECT threshold, calls, flagged, limit_calls - calls AS capacity_left,
+       CASE WHEN calls > limit_calls THEN 'Over capacity'
+            WHEN priority = 1 THEN 'Pilot' ELSE 'Fits' END AS decision
+FROM ranked ORDER BY threshold DESC;
