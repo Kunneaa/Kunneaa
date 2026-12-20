@@ -1,8 +1,8 @@
-![Nguyen Tran Gia Bao — Business Intelligence, Data Analytics and Data Science](./assets/header.svg)
+![Nguyen Tran Gia Bao — Quantitative Researcher, Business Intelligence, Data Analytics and Data Science](./assets/header.svg)
 
-I’m **Bao**. I build SQL data models and Power BI dashboards for sales, inventory and finance. In Python, I study how choices made during data preparation change the decisions a model supports.
+I’m **Bao**, a **quantitative researcher** working across business intelligence, data analytics and data science. I build SQL data models and Power BI dashboards for sales, inventory and finance. I use Python to test whether a pattern holds up on new data.
 
-I start with a practical question. **What decision will change when someone sees the numbers?**
+**[Retention analysis in SQL](https://github.com/Kunneaa/Kunneaa/tree/main/retention)**  ·  **[Backtest timing in Python](https://github.com/Kunneaa/Kunneaa/tree/main/research)**
 
 ### Who should get a retention call?
 
@@ -13,6 +13,12 @@ Imagine a team with 10,000 customers and time for 6,000 calls. I used SQL to com
 I’d pilot **0.47**. Compared with 0.50, about **642 extra calls** would put **316 more eventual churners** on the list. The next question is how many would stay because of the call.
 
 **[Read the case study →](https://github.com/Kunneaa/Kunneaa/tree/main/retention)**  ·  [Run the SQL](https://github.com/Kunneaa/Kunneaa/blob/main/retention/capacity.sql)  ·  [Inspect the test results](https://github.com/Kunneaa/Churn-Prediction/blob/main/reports/results/final_test_results.csv)
+
+### Can a backtest find a signal in noise?
+
+I tested a rule on synthetic returns with no predictive signal. When the rule could see the return it was about to earn, all four test periods looked profitable. Moving the cutoff back one observation changed the sign in two of them.
+
+[Read the research note →](https://github.com/Kunneaa/Kunneaa/tree/main/research)  ·  [Reproduce the experiment](https://github.com/Kunneaa/Kunneaa/blob/main/research/timing.py)
 
 ### Selected projects
 
@@ -25,6 +31,7 @@ I’d pilot **0.47**. Compared with 0.50, about **642 extra calls** would put **
 
 ### How I work
 
+- **Quantitative research** · I use walk-forward tests to check how results change across time periods and track drawdowns alongside returns.
 - **Business intelligence** · I check the grain of each table and reconcile totals before building Power BI measures on SQL Server data.
 - **Data analytics** · I compare cohorts and look for missing values that carry information. In the churn project, customers missing a handset attribute had a higher churn rate, so we tested a missing-value indicator.
 - **Data science** · I fit preprocessing inside cross-validation folds and inspect errors by customer segment before recommending a threshold.
