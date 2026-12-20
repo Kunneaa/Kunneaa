@@ -1,0 +1,22 @@
+{
+  "ERP reporting": {
+    "tests_passed": 878,
+    "coverage_percent": 97.65
+  },
+  "Retail forecasting": {
+    "tests_passed": 795,
+    "coverage_percent": 93.58
+  },
+  "Sales activity": {
+    "tests_passed": 343,
+    "coverage_percent": 98.08
+  },
+  "Trade analytics": {
+    "tests_passed": 1717,
+    "coverage_percent": 92.69
+  },
+  "Telecom churn": {
+    "tests_passed": 95,
+    "coverage_percent": 99.25
+  }
+}

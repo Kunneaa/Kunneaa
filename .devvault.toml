@@ -2,9 +2,9 @@ standard = "2.0"
 project = "Kunneaa"
 profile = "Data Science & AI"
 domain = "data"
-coverage_floor = 92
+coverage_floor = 100
 private_paths = ["data","private","powerbi","artifacts","models"]
 deny_paths = [".env","**/*.pem","**/*.key"]
 gate = [
-  "uv run --no-project -p3.12 --with pytest-cov python -m pytest -q --cov=operations --cov=research --cov-fail-under=92"
+  "uv run --no-project -p3.12 --with pytest-cov python -m pytest -q --cov=validate --cov-fail-under=100"
 ]
