@@ -1,8 +1,12 @@
-# Nguyen Tran Gia Bao
+[![Nguyen Tran Gia Bao · Business Intelligence and Data Analytics · Original Power BI overview layout](assets/portfolio.png)](https://kunneaa.github.io/power-bi-report-map/)
 
-**Business Intelligence & Data Analytics** · SQL Server · Power BI · Python &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/kunne/)
+[**Explore my Power BI report ↗**](https://kunneaa.github.io/power-bi-report-map/) &nbsp; · &nbsp; [Layout extractor](https://github.com/Kunneaa/power-bi-report-map) &nbsp; · &nbsp; [Engineering checks](#engineering-checks) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kunne/)
 
-I’m Bao, a Computer Science student at HCMUT. I build reports for sales, finance and inventory teams. Two questions guide my work. Can I trace a number back to the ledger? Would it change if someone refreshed the report twice?
+I’m Bao, a Computer Science student at HCMUT. I build SQL Server models, Power BI reports and Python pipelines for sales, inventory and finance. I want to know whether a number ties back to the ledger and whether it stays the same after a second refresh.
+
+### Inside a five-page retail report
+
+[Open the forecast page](https://kunneaa.github.io/power-bi-report-map/#page-3) and inspect the filters above the chart. They keep the forecast origin, target population and model comparison in context. The viewer maps **56 components** from my original Power BI project. It shows the layout and the reasoning behind it while keeping the data and formulas private.
 
 ### Selected projects
 
@@ -34,6 +38,16 @@ Before comparing shipment prices, I check whether the source unit describes a we
 
 In a team project, I handled data exploration, preprocessing, the configurable pipeline, the notebook and feature experiments. I compared imputation, encoding, scaling, dimensionality reduction and feature selection. The team kept a separate holdout for final evaluation.
 
-The checks below cover software behavior. They do not measure business impact or model accuracy. One separate ERP graph snapshot is still under review.
+### Engineering checks
 
-[Review the engineering checks](checks.json) · Source data, internal code and research remain private.
+I ran the test suites on local checkouts. The figures below measure software test coverage, so they say nothing about sales performance or forecast accuracy.
+
+| Project | Passing tests | Coverage |
+| --- | ---: | ---: |
+| ERP reporting | 878 | 97.63% |
+| Retail forecasting | 795 | 93.58% |
+| Sales activity | 343 | 98.08% |
+| Trade analytics | 1,717 | 92.69% |
+| Telecom churn | 95 | 99.25% |
+
+[Check summary](checks.json) · [Public report viewer tests](https://github.com/Kunneaa/power-bi-report-map/actions)
