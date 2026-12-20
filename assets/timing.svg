@@ -1,0 +1,11 @@
+<svg width="800" height="388" viewBox="0 0 800 388" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>A signal in noise?</title>
+<defs><linearGradient id="glow" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#0a1124"/><stop offset="1" stop-color="#142044"/></linearGradient></defs>
+<rect width="800" height="388" rx="24" fill="url(#glow)"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#f8faff">
+<text x="40" y="59" font-family="Menlo,monospace" font-size="24" letter-spacing="2.5" fill="#bea8ff">01   QUANT  /  PYTHON</text>
+<path d="M722 74l35-35m-31 0h31v31" stroke="#bea8ff" stroke-width="5" fill="none"/>
+<text x="38" y="127" font-size="50" font-weight="700" letter-spacing="-1.8">A signal in noise?</text>
+<text x="40" y="171" font-size="28" fill="#bdccea">One period of look-ahead changes the result.</text>
+<path d="M40 276H755" stroke="#596887" stroke-width="2"/><rect x="94" y="241.0" width="29" height="35.0" rx="4" fill="#ac95ff"/><rect x="129" y="276.0" width="29" height="32.4" rx="4" fill="#6ff4dc"/><text x="125" y="353" font-size="24" text-anchor="middle" fill="#a7b8e3">B1</text><rect x="207" y="219.6" width="29" height="56.4" rx="4" fill="#ac95ff"/><rect x="242" y="260.3" width="29" height="15.7" rx="4" fill="#6ff4dc"/><text x="238" y="353" font-size="24" text-anchor="middle" fill="#a7b8e3">B2</text><rect x="320" y="225.8" width="29" height="50.2" rx="4" fill="#ac95ff"/><rect x="355" y="276.0" width="29" height="8.0" rx="4" fill="#6ff4dc"/><text x="351" y="353" font-size="24" text-anchor="middle" fill="#a7b8e3">B3</text><rect x="433" y="194.6" width="29" height="81.4" rx="4" fill="#ac95ff"/><rect x="468" y="233.1" width="29" height="42.9" rx="4" fill="#6ff4dc"/><text x="464" y="353" font-size="24" text-anchor="middle" fill="#a7b8e3">B4</text><text x="554" y="240" font-size="24" fill="#c8b6ff">Same period</text><text x="554" y="321" font-size="24" fill="#76fadc">Prior only</text>
+</g></svg>

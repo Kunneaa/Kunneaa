@@ -1,37 +1,22 @@
-![Nguyen Tran Gia Bao — Quantitative Researcher, Business Intelligence, Data Analytics and Data Science](./assets/header.svg)
+![Nguyen Tran Gia Bao — Quantitative Researcher, Business Intelligence, Data Analytics and Data Science](./assets/masthead.png)
 
-I’m **Bao**, a **quantitative researcher** working across business intelligence, data analytics and data science. I build SQL data models and Power BI dashboards for sales, inventory and finance. I use Python to test whether a pattern holds up on new data.
+**I’m Bao, a quantitative researcher and Computer Science student at HCMUT.** I test financial time series in Python and build SQL Server models and Power BI dashboards for sales, inventory and finance.
 
-**[Retention analysis in SQL](https://github.com/Kunneaa/Kunneaa/tree/main/retention)**  ·  **[Backtest timing in Python](https://github.com/Kunneaa/Kunneaa/tree/main/research)**
+[LinkedIn](https://www.linkedin.com/in/kunne/)  ·  [Quantitative research](https://github.com/Kunneaa/Kunneaa/tree/main/research)  ·  [Business intelligence](https://github.com/Kunneaa/Kunneaa/tree/main/operations)  ·  [Data science](https://github.com/Kunneaa/telecom-churn-prediction)
 
-### Who should get a retention call?
+### Two decisions, two experiments
 
-Imagine a team with 10,000 customers and time for 6,000 calls. I used SQL to compare three thresholds from our telecom churn study and estimate the workload at each one.
+<a href="https://github.com/Kunneaa/Kunneaa/tree/main/research"><img width="49%" src="./assets/timing.svg" alt="Python backtest on synthetic returns. The same-period rule looks positive in all four blocks. Using prior information, two blocks turn negative."></a> <a href="https://github.com/Kunneaa/Kunneaa/tree/main/retention"><img width="49%" src="./assets/allocation.svg" alt="SQL case study. The 0.47 threshold requires an estimated 5,723 calls and fits a 6,000-call budget."></a>
 
-[![Estimated calls at thresholds 0.50, 0.47 and 0.31. The 0.47 threshold flags about 3,558 eventual churners within a 6,000-call budget.](./assets/capacity.svg)](https://github.com/Kunneaa/Kunneaa/tree/main/retention)
+In the [backtest](https://github.com/Kunneaa/Kunneaa/tree/main/research), removing one period of look-ahead turned two of four positive blocks negative. In the [retention case](https://github.com/Kunneaa/Kunneaa/tree/main/retention), a threshold of 0.47 would flag about **316 more eventual churners** than 0.50 and stay within the call budget.
 
-I’d pilot **0.47**. Compared with 0.50, about **642 extra calls** would put **316 more eventual churners** on the list. The next question is how many would stay because of the call.
+### Selected work
 
-**[Read the case study →](https://github.com/Kunneaa/Kunneaa/tree/main/retention)**  ·  [Run the SQL](https://github.com/Kunneaa/Kunneaa/blob/main/retention/capacity.sql)  ·  [Inspect the test results](https://github.com/Kunneaa/Churn-Prediction/blob/main/reports/results/final_test_results.csv)
-
-### Can a backtest find a signal in noise?
-
-I tested a rule on synthetic returns with no predictive signal. When the rule could see the return it was about to earn, all four test periods looked profitable. Moving the cutoff back one observation changed the sign in two of them.
-
-[Read the research note →](https://github.com/Kunneaa/Kunneaa/tree/main/research)  ·  [Reproduce the experiment](https://github.com/Kunneaa/Kunneaa/blob/main/research/timing.py)
-
-### Selected projects
-
-| Project | What I worked on |
+| Project | What to look for |
 | --- | --- |
-| [Telecom churn](https://github.com/Kunneaa/Churn-Prediction) | Explored **100,000 customer records** and built the preprocessing pipeline. I tested how imputation, encoding, scaling and feature selection affected the models. |
-| [Research paper ranking](https://github.com/Kunneaa/data-mining) | Our team combined association rules, clustering and supervised models to prioritize **596 papers** for one researcher. We placed **9th of 28 teams** on the private leaderboard. |
-| [Driving risk and path planning](https://github.com/Kunneaa/NMAI) | Linked behavior predictions to a grid of traversal costs to see how an A* planner changes routes in simulated traffic. |
-| [Vietnamese video search](https://github.com/Kunneaa/Video-Search-AI-Agent) | Connected text queries to video frames so a user can preview a match and export its timestamp. |
-
-### How I work
-
-- **Quantitative research** · I use walk-forward tests to check how results change across time periods and track drawdowns alongside returns.
-- **Business intelligence** · I check the grain of each table and reconcile totals before building Power BI measures on SQL Server data.
-- **Data analytics** · I compare cohorts and look for missing values that carry information. In the churn project, customers missing a handset attribute had a higher churn rate, so we tested a missing-value indicator.
-- **Data science** · I fit preprocessing inside cross-validation folds and inspect errors by customer segment before recommending a threshold.
+| [Sales and inventory reporting](https://github.com/Kunneaa/Kunneaa/tree/main/operations#sales-reconciliation) | How a join can inflate a revenue figure, with a runnable SQLite example and a Power BI measure. |
+| [Retail forecasting](https://github.com/Kunneaa/Kunneaa/tree/main/operations#seven-day-forecast) | A seven-day sales baseline and a check for systematic underforecasting. |
+| [Telecom churn](https://github.com/Kunneaa/telecom-churn-prediction) | I explored **100,000 records** and built a pipeline to compare imputation, encoding, scaling and feature selection. |
+| [Paper ranking](https://github.com/Kunneaa/data-mining) | Our team prioritized **596 papers** for one researcher and placed **9th of 28 teams** on the private course leaderboard. |
+| [Risk-aware path planning](https://github.com/Kunneaa/risk-aware-path-planning) | How a prediction about another vehicle changes the route a simulated planner selects. |
+| [Vietnamese video search](https://github.com/Kunneaa/vietnamese-video-search) | Text-to-frame search across Vietnamese video archives with timestamp export. |

@@ -32,6 +32,6 @@ sqlite3 -header -column :memory: < capacity.sql
 - Each row represents a different policy applied to the same customers. Compare the rows individually. The SQL ranks feasible thresholds by expected churners identified and rounds only for display. Rounded columns can differ by one when added together.
 - The 10,000 customers and 6,000 calls are scenario assumptions. Our team evaluated the model on a separate 20,000-row holdout. A live customer base may have a very different churn rate. Before rollout, measure precision and call volume again on a recent cohort.
 
-I built this scenario from our team's [test metrics](https://github.com/Kunneaa/Churn-Prediction/blob/b5d7a652bb720636b2de09877ed22995cb736ed7/reports/results/final_test_results.csv) and [model report](https://github.com/Kunneaa/Churn-Prediction/blob/b5d7a652bb720636b2de09877ed22995cb736ed7/reports/report.md). In the original project, my work covered data exploration, preprocessing, the configurable pipeline and experiments on feature preparation.
+I built this scenario from our team's [test metrics](https://github.com/Kunneaa/telecom-churn-prediction/blob/b5d7a652bb720636b2de09877ed22995cb736ed7/reports/results/final_test_results.csv) and [model report](https://github.com/Kunneaa/telecom-churn-prediction/blob/b5d7a652bb720636b2de09877ed22995cb736ed7/reports/report.md). In the original project, my work covered data exploration, preprocessing, the configurable pipeline and experiments on feature preparation.
 
 [Back to my profile](https://github.com/Kunneaa)
