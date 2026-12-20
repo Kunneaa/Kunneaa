@@ -18,6 +18,23 @@ class PublishedProfile(unittest.TestCase):
             self.assertGreater(result["tests_passed"], 0)
             self.assertTrue(0 < result["coverage_percent"] <= 100)
 
+    def test_summary_matches_profile(self):
+        checks = json.loads(Path("checks.json").read_text())
+        profile = Path("README.md").read_text()
+        for label, row in checks.items():
+            self.assertIn(
+                f"| {label} | {row['tests_passed']:,} | {row['coverage_percent']:.2f}% |",
+                profile,
+            )
+        review = Path("Engineering-checks.md").read_text()
+        self.assertEqual(review.count("\n## "), 5)
+        self.assertEqual(review.count("*Scope.* "), 5)
+        churn = checks["Telecom churn"]
+        self.assertIn(
+            f"**{churn['tests_passed']} tests passed** · {churn['coverage_percent']:.2f}% coverage",
+            review,
+        )
+
     def test_bad_checks(self):
         with self.assertRaises(ValueError):
             validate({})
@@ -37,6 +54,6 @@ class PublishedProfile(unittest.TestCase):
 
     def test_files(self):
         files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
-        allow = {"README.md", "checks.json", "test_portfolio.py", ".gitignore",
+        allow = {"Engineering-checks.md", "README.md", "checks.json", "test_portfolio.py", ".gitignore",
                  ".devvault.toml", ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py"}
         self.assertFalse(set(files) - allow)

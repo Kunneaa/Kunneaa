@@ -51,3 +51,5 @@ I ran the test suites on local checkouts. The figures below measure software tes
 | Telecom churn | 95 | 99.25% |
 
 [Check summary](checks.json) · [Public report viewer tests](https://github.com/Kunneaa/power-bi-report-map/actions)
+
+[Read five test cases from my projects](Engineering-checks.md) · How I checked holdout reporting, subtitle matching, catalog updates, path costs and physics answers.
