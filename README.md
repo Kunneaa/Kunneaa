@@ -18,6 +18,17 @@ I’m Bao, a Computer Science student at HCMUT. I build SQL Server models, Power
 | [Trade analytics](#trade-analytics) | Unit normalization and a review process for ambiguous import and export records. |
 | [Telecom churn](#telecom-churn) | A configurable feature pipeline for a team machine learning project. |
 
+### Code you can open
+
+The repositories behind the projects above are private. These four are public.
+
+| Repository | What it does |
+| --- | --- |
+| [Paper reading priority](https://github.com/Kunneaa/data-mining) | Ranks 596 papers for one researcher with association rules, clustering and supervised learning. Our team placed 9th of 28. |
+| [Vietnamese video search](https://github.com/Kunneaa/vietnamese-video-search) | Finds video frames from Vietnamese text and keeps the subtitle timing. Built with FAISS, FastAPI and React. |
+| [Risk-aware path planning](https://github.com/Kunneaa/risk-aware-path-planning) | Shows how predicted driving behavior changes a risk map and the path an A* planner chooses in simulation. |
+| [Power BI report map](https://github.com/Kunneaa/power-bi-report-map) | Extracts the layout of my retail report into an interactive page. |
+
 ### ERP reporting
 
 I built separate Power BI reports for sales, inventory, accounts receivable and accounts payable. The reports share definitions for overlapping measures. I added checks against the source ledgers and across reports, so a discrepancy can be traced to the report that introduced it. The project catalog documents 16 implemented content pages across the four files.
@@ -44,10 +55,10 @@ I ran the test suites on local checkouts. The figures below measure software tes
 
 | Project | Passing tests | Coverage |
 | --- | ---: | ---: |
-| ERP reporting | 878 | 97.63% |
+| ERP reporting | 985 | 97.82% |
 | Retail forecasting | 795 | 93.58% |
 | Sales activity | 343 | 98.08% |
-| Trade analytics | 1,717 | 92.69% |
+| Trade analytics | 1,856 | 93.19% |
 | Telecom churn | 95 | 99.25% |
 
 [Check summary](checks.json) · [Public report viewer tests](https://github.com/Kunneaa/power-bi-report-map/actions)

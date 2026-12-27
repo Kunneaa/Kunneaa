@@ -52,6 +52,6 @@ The planner rejected blocked diagonal corners. The path cost matched an independ
 
 The tests rejected results that fell outside the compiled plan and checked unit handling in the offline path. The suite also passed 1,353 subtests.
 
-**62 tests passed** · 84.62% coverage · Python source tree
+**95 tests passed** · 84.73% coverage · Python source tree
 
 *Scope.* One optional local language-model test was skipped. These results do not measure live model accuracy.
