@@ -55,5 +55,5 @@ class PublishedProfile(unittest.TestCase):
     def test_files(self):
         files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
         allow = {"Engineering-checks.md", "README.md", "checks.json", "test_portfolio.py", ".gitignore",
-                 ".devvault.toml", ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py"}
+                 ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py"}
         self.assertFalse(set(files) - allow)
