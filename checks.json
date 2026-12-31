@@ -1,7 +1,7 @@
 {
   "ERP reporting": {
-    "tests_passed": 985,
-    "coverage_percent": 97.82
+    "tests_passed": 1019,
+    "coverage_percent": 97.89
   },
   "Retail forecasting": {
     "tests_passed": 795,
