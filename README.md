@@ -1,8 +1,8 @@
-[![Nguyen Tran Gia Bao · ERP and data analytics · Dynamics NAV, SQL Server, Power BI and Python](assets/portfolio.png)](assets/erp-reconciliation.pdf)
+[![Nguyen Tran Gia Bao · ERP and data analytics · Dynamics NAV, SQL Server, Power BI and Python](assets/portfolio.png)](https://kunneaa.github.io/Kunneaa/)
 
-[**ERP case study (PDF)**](assets/erp-reconciliation.pdf) · [SQL example](examples/sales-to-receivables.sql) · [Power BI report map](https://kunneaa.github.io/power-bi-report-map/) · [LinkedIn](https://www.linkedin.com/in/kunne/)
+[**Interactive portfolio**](https://kunneaa.github.io/Kunneaa/) · [Tiếng Việt](https://kunneaa.github.io/Kunneaa/?lang=vi) · [ERP case study (PDF)](assets/erp-reconciliation.pdf) · [SQL example](examples/sales-to-receivables.sql) · [LinkedIn](https://www.linkedin.com/in/kunne/)
 
-I’m Bao, a Computer Science student at HCMUT. I use SQL Server, Python and Power BI to answer questions that come up at month-end. When two reports disagree, I trace the difference back to the transactions and the rules each team uses.
+I’m Bao, a Computer Science student at HCMUT. One question runs through my ERP work. **How can two reports disagree when both are right?** I work with SQL Server, Python and Power BI to trace the difference back to the transactions and the rules each team uses.
 
 ### ERP analytics with Microsoft Dynamics NAV
 
@@ -17,7 +17,7 @@ I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts R
 
 I also checked for duplicate keys and unmatched records during refresh. Across reports, I compared shared measures such as open orders and cost of goods sold. Each Power BI report shows the latest reconciliation status.
 
-**Try the [SQL example](examples/sales-to-receivables.sql).** Run it in SQLite without loading any data. In this fictional month, net item sales of USD 1,200 reconcile to credit sales of USD 1,045. Change the two entries described at the bottom of the query. The total still matches, but the check catches both errors. The [one-page walkthrough](assets/erp-reconciliation.pdf) shows the calculation. Company records and internal queries remain private.
+**[Try the reconciliation](https://kunneaa.github.io/Kunneaa/#case)** and introduce two offsetting errors. The total still matches, but the document check catches both. You can also run the [SQL example](examples/sales-to-receivables.sql) in SQLite or read the [one-page walkthrough](assets/erp-reconciliation.pdf). The example uses fictional data. Company records and internal queries remain private.
 
 ### Other analytics projects
 
