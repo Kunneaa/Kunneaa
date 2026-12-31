@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102f36">
-<title>Nguyen Tran Gia Bao | ERP Data Analyst</title>
-<meta name="description" content="How I reconcile sales, inventory and finance in Microsoft Dynamics NAV. Explore a working SQL example, a Power BI report map and my quantitative research background.">
-<meta property="og:title" content="Nguyen Tran Gia Bao | ERP Data Analyst">
-<meta property="og:description" content="Explore an interactive sales reconciliation, my ERP reporting work and selected data projects.">
+<title>Nguyen Tran Gia Bao | Data Science</title>
+<meta name="description" content="Nguyen Tran Gia Bao’s data science portfolio. Compare retail forecasts, reconcile ERP transactions with SQL and explore research on paper recommendations and quantitative signals.">
+<meta property="og:title" content="Nguyen Tran Gia Bao | Data Science">
+<meta property="og:description" content="Try a document-level SQL check, compare five weeks of retail forecasts and see why two recommendation methods trade places on held-out data.">
 <meta property="og:image" content="https://kunneaa.github.io/Kunneaa/preview.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23102f36'/%3E%3Cpath d='M5 10h6v16H5zM13 6h6v4h-6z' fill='%2387e4d0'/%3E%3Cpath d='M21 10h6v16h-6z' fill='%23ffc278'/%3E%3C/svg%3E">
@@ -40,29 +40,31 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font
 tr.diff td:last-child{color:#953e1c;font-weight:bold;background:#ffe6d5;padding-right:7px}
 .pair{gap:20px;justify-content:space-between;border-top:1px solid var(--rule);padding-top:19px;margin-top:8px}.toggle{background:var(--teal);color:white;padding:12px 16px}.toggle:hover{background:var(--ink)}.toggle[aria-pressed=true]{background:#96451e}.result{font:600 .94rem/1.5 var(--mono);color:var(--teal);text-align:right}.result.flag{color:#943e19}.note{font-size:.92rem;color:var(--sub);margin-top:13px}
 .work{background:#e7f1ec}.work .copy{max-width:34em}.issues{border-top:1px solid #a4beb7}details{border-bottom:1px solid #a4beb7;padding:21px 0}summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:22px;line-height:1.45;font-weight:600;font-size:1.12rem;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:1.6rem;font-weight:400;color:var(--teal);line-height:1}details[open] summary:after{content:'−'}details p{margin-top:13px;color:#344f51;max-width:95%}
-.showcase{margin-top:34px}.row{display:grid;grid-template-columns:1fr 1.15fr .48fr;gap:34px;align-items:center;border-top:1px solid var(--rule);padding:30px 0}.row:last-child{padding-bottom:0}.row p{color:var(--sub)}.row a{color:var(--teal);justify-self:end;font-weight:600;text-align:right}.row a:hover{color:var(--ink)}
+
 footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;max-width:34em}footer strong{display:block;font:400 1.8rem/1.4 var(--serif);margin-bottom:7px}.skip{position:absolute;left:12px;top:-140px;background:white;color:var(--ink);padding:16px;z-index:4}.skip:focus{top:8px}
-@media(max-width:1000px){.hero{grid-template-columns:.95fr 1.05fr;gap:4%}h1{font-size:clamp(3.2rem,6.75vw,4.35rem)}.two{gap:5%}.bar span{font-size:.875rem}.row{gap:22px}th,td{padding:13px 6px}}
-@media(max-width:820px){.hero,.two{display:grid;grid-template-columns:1fr;gap:44px}.hero{padding:48px 0 42px}h1{font-size:clamp(3.6rem,10.8vw,5.2rem)}h1 br{display:block}.lead{max-width:36em}.plot{height:235px}#detail{min-height:3em}.block{padding:58px 0}.row{grid-template-columns:1fr auto;gap:12px 18px}.row p{grid-column:1/-1}.row a{grid-column:2;grid-row:1}.actions{margin-top:22px}.box{width:89%}header .box{height:68px}.two .copy{max-width:none}.legend small{max-width:45%}}
-@media(max-width:540px){nav{gap:17px;font-size:.9rem}header .desk{display:none}h1 br{display:block}.hero{padding-top:44px}.lead{font-size:1.08rem}.bar b{font-size:.86rem}.bar span{font-size:.84rem}.plot{height:204px;margin-top:16px}.legend{font-size:1rem;display:grid;gap:3px}.legend small{font-size:.82rem;max-width:none;text-align:left}.row{display:block}.row p{margin:13px 0}.row a{text-align:left}th,td{font-size:.91rem;padding:12px 3px}thead th{font-size:.84rem}.pair{gap:12px;flex-wrap:wrap}.result{font-size:.87rem}.toggle{font-size:.94rem}.kicker{font-size:.81rem}.actions{gap:18px}.primary{padding:12px 17px}.logo{font-size:1.05rem}.logo svg{width:29px}#detail{min-height:4.65em}.block .kicker{margin-bottom:13px}.two{gap:27px}h3{font-size:1.55rem}}
+@media(max-width:1000px){.hero{grid-template-columns:.95fr 1.05fr;gap:4%}h1{font-size:clamp(3.2rem,6.75vw,4.35rem)}.two{gap:5%}.bar span{font-size:.875rem}th,td{padding:13px 6px}}
+@media(max-width:820px){.hero,.two{display:grid;grid-template-columns:1fr;gap:44px}.hero{padding:48px 0 42px}h1{font-size:clamp(3.6rem,10.8vw,5.2rem)}h1 br{display:block}.lead{max-width:36em}.plot{height:235px}#detail{min-height:3em}.block{padding:58px 0}.actions{margin-top:22px}.box{width:89%}header .box{height:68px}.two .copy{max-width:none}.legend small{max-width:45%}}
+@media(max-width:540px){nav{gap:17px;font-size:.9rem}header .desk{display:none}h1 br{display:block}.hero{padding-top:44px}.lead{font-size:1.08rem}.bar b{font-size:.86rem}.bar span{font-size:.84rem}.plot{height:204px;margin-top:16px}.legend{font-size:1rem;display:grid;gap:3px}.legend small{font-size:.82rem;max-width:none;text-align:left}th,td{font-size:.91rem;padding:12px 3px}thead th{font-size:.84rem}.pair{gap:12px;flex-wrap:wrap}.result{font-size:.87rem}.toggle{font-size:.94rem}.kicker{font-size:.81rem}.actions{gap:18px}.primary{padding:12px 17px}.logo{font-size:1.05rem}.logo svg{width:29px}#detail{min-height:4.65em}.block .kicker{margin-bottom:13px}.two{gap:27px}h3{font-size:1.55rem}}
 @media(max-width:370px){.bar b{font-size:.76rem}.bar span{font-size:.78rem}h1{font-size:3rem}header nav a:first-child{display:none}.box{width:91%}.actions{font-size:.95rem}.pair{align-items:start}}
-#research{border-bottom:1px solid var(--rule)}.research-results .copy{margin:16px 0 12px}.research-results td strong{color:var(--teal)}.research-results .note{margin-top:18px}
+.research-results .copy{margin:16px 0 12px}.research-results td strong{color:var(--teal)}.research-results .note{margin-top:18px}
+#research{border-top:1px solid var(--rule)}.metric-controls,.metric-controls div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.metric-controls div{gap:0;border:1px solid var(--teal);border-radius:6px}.metric-controls button{padding:7px 12px;letter-spacing:.03em;font:600 .95rem var(--mono);border-radius:4px;color:var(--teal)}.metric-controls button[aria-pressed=true]{background:var(--teal);color:white}#metric-note{margin:16px 0 10px}#weeks th{white-space:nowrap}#weeks tr:last-child{background:#e7f1ec}#weeks tr:last-child th{font-weight:600}.research-results #finding{font-size:1.02rem}
+@media(max-width:760px){header .desk{display:none}header nav{font-size:.87rem;gap:15px}}@media(max-width:590px){header .box{height:auto;flex-direction:column;align-items:start;gap:10px;padding:15px 0 12px}header nav{width:100%;justify-content:space-between;gap:6px}header nav a:first-child{display:block}.metric-controls button{padding:7px 9px;font-size:.86rem}.hero{padding-top:29px}#weeks td,#weeks th{font-size:.85rem}#forecast thead th{font-size:.8rem}#forecast table{table-layout:fixed}#forecast table th:first-child{width:30%}.actions{gap:14px;font-size:.93rem}.actions .primary{padding:11px 14px}}@media(max-width:360px){#weeks td,#weeks th,#forecast thead th{font-size:.75rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#case" data-vi="Đến ví dụ đối soát">Skip to example</a>
 <header class="dark"><div class="box">
 <a class="logo" href="#top" aria-label="Kunneaa"><svg width="36" height="30" viewBox="0 0 36 30" aria-hidden="true"><path fill="#87e4d0" d="M0 9h7v20H0zM9 5h7v4H9zM18 1h7v4h-7z"/><path fill="#ffc278" d="M27 5h7v6h-7z"/><path fill="#fff" d="M27 13h7v16h-7z"/></svg>Kunneaa</a>
-<nav><a href="#work" data-vi="Dự án ERP">ERP work</a><a class="desk" href="#research" data-vi="Nghiên cứu">Research</a><a href="https://www.linkedin.com/in/kunne/">LinkedIn</a><button type="button" id="lang" aria-label="Tiếng Việt">VI</button></nav>
+<nav><a href="#case">ERP</a><a href="#forecast" data-vi="Dự báo">Forecasting</a><a href="#research" data-vi="Hệ gợi ý">Ranking</a><a href="#quant">Quant</a><a class="desk" href="https://www.linkedin.com/in/kunne/">LinkedIn</a><button type="button" id="lang" aria-label="Tiếng Việt">VI</button></nav>
 </div></header>
 <main id="top">
 <section class="dark"><div class="hero box">
-<div><p class="kicker" data-vi="Phân tích dữ liệu ERP">ERP Data Analyst</p>
+<div><p class="kicker">Data Science</p>
 <h1 id="name">Nguyen Tran <br>Gia Bao</h1>
-<p class="lead" data-vi="Tôi xây dựng báo cáo Power BI cho bộ phận kinh doanh, kho và kế toán. Khi hai con số không khớp, tôi lần theo từng giao dịch để tìm nguyên nhân.">I build Power BI reports for sales, inventory and finance teams. When two numbers disagree, I trace them back to the transactions.</p>
-<div class="actions"><a class="primary" href="#case" data-vi="Thử đối soát">Try the reconciliation</a><a href="https://github.com/Kunneaa">GitHub</a></div></div>
+<p class="lead" data-vi="Khi doanh số giảm, tôi muốn biết nhu cầu giảm hay kệ hàng đã trống. Tôi dùng SQL và Python để kiểm tra từng giả định trong phân tích ERP, dự báo bán lẻ, hệ gợi ý và nghiên cứu định lượng.">When sales fall, I want to know whether demand fell or the shelves were empty. I use SQL and Python to test assumptions like these in ERP analytics, retail forecasting, recommender systems and quantitative research.</p>
+<div class="actions"><a class="primary" href="#forecast" data-vi="So sánh dự báo">Compare forecasts</a><a href="#case" data-vi="Thử đối soát ERP">Try the ERP check</a><a href="https://github.com/Kunneaa">GitHub</a></div></div>
 <figure aria-labelledby="chart-title">
-<figcaption class="legend"><span id="chart-title" data-vi="Từ tiền hàng đến bán chịu">From item sales to credit sales</span><small data-vi="Số liệu giả lập · USD">Sample data · USD</small></figcaption>
+<figcaption class="legend"><span id="chart-title" data-vi="ERP · Từ tiền hàng đến bán chịu">ERP · From item sales to credit sales</span><small data-vi="Số liệu giả lập · USD">Sample data · USD</small></figcaption>
 <div class="plot" role="group" aria-labelledby="chart-title">
 <button class="bar" style="--b:0%;--h:72%;--out:72%" aria-pressed="false"><b>$1,200</b><i></i><span data-vi="Tiền hàng">Items</span></button>
 <button class="bar" style="--b:72%;--h:3%;--out:75%" aria-pressed="false"><b>+$50</b><i></i><span data-vi="Cước">Freight</span></button>
@@ -73,7 +75,7 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <p id="detail" aria-live="polite">Credit sales total $1,045. Select a bar to see why the sales report starts at $1,200.</p>
 </figure></div></section>
 <section class="box block two" id="case">
-<div><p class="kicker" data-vi="Đối soát bằng SQL">SQL reconciliation</p>
+<div><p class="kicker" data-vi="Phân tích ERP · SQL">Business analytics · ERP &amp; SQL</p>
 <h2 data-vi="Tổng tháng khớp, chứng từ vẫn sai?">Can the month balance with two errors?</h2>
 <p class="copy" data-vi="Một hóa đơn có thể có nhiều dòng hàng. Tôi cộng theo từng chứng từ trước khi nối với sổ khách hàng để tránh nhân đôi số tiền. Sau đó tôi kiểm tra cả từng chứng từ lẫn tổng tháng.">One invoice can have several lines. I sum the lines by document before joining to the customer ledger so the join can’t multiply an invoice amount. Then I check each document as well as the monthly total.</p>
 <div class="links"><a href="https://github.com/Kunneaa/Kunneaa/blob/main/examples/sales-to-receivables.sql" data-vi="Xem truy vấn SQL">View SQL</a><a href="https://github.com/Kunneaa/Kunneaa/blob/main/assets/erp-reconciliation.pdf" data-vi="Xem bản PDF">Case study (PDF)</a></div></div>
@@ -91,6 +93,19 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <details><summary data-vi="Vì sao nợ quá hạn tăng trong tuần?">Why did overdue receivables rise this week?</summary><p data-vi="Tôi so sánh dư nợ từng khách ở hai ngày chốt, tách hóa đơn mới, khoản đã thu và số dư vừa chuyển sang nhóm tuổi nợ cao hơn. Nhờ vậy có thể nhận ra khi nợ cũ quá hạn dù khách không mua thêm.">I compared customer balances seven days apart and separated new invoices, collections and balances moving into older aging buckets. An existing invoice can cross an overdue threshold even when the customer makes no new purchase.</p></details>
 <details><summary data-vi="Vì sao công nợ phải trả lệch sổ cái?">Why do payables differ from the general ledger?</summary><p data-vi="Tôi tính lại số dư nhà cung cấp tại ngày cuối tháng theo ngày ghi sổ. Sau khi tách các bút toán ghi thẳng vào sổ cái, tôi đánh dấu phần còn lệch để kế toán kiểm tra chứng từ.">I rebuilt month-end vendor balances by posting date, isolated entries posted directly to the general ledger and flagged the remaining difference for review.</p></details>
 </div></div></section>
+<section id="projects"><div class="box block two" id="forecast">
+<div><p class="kicker" data-vi="Dự báo bán lẻ · 7 ngày">Retail forecasting · 7 days</p>
+<h2 data-vi="Nếu sai số lớn gây thiệt hại nhiều hơn, bạn chọn mô hình nào?">Which model would you pick if large misses cost more?</h2>
+<p class="copy" data-vi="Tôi dự báo lượng bán ghi nhận cho 5.000 cặp cửa hàng và sản phẩm. Mỗi tuần có 35.000 quan sát, tính cả ngày hết hàng. Khi kệ trống, lượng bán không cho biết khách còn muốn mua bao nhiêu.">I forecast recorded sales for 5,000 store–product pairs. Each week covers 35,000 observations, including stockouts. When the shelf is empty, sales alone can’t tell us how much more shoppers would have bought.</p>
+<p class="copy" data-vi="Tôi đánh giá cuốn chiếu trên bốn tuần rồi kiểm tra trên một tuần giữ riêng. Hãy đổi thước đo để xem khi nào ETS và LightGBM đổi thứ hạng.">I used four rolling validation weeks and kept a later week for testing. Switch the error metric to see when ETS and LightGBM trade places.</p>
+<div class="links"><a href="https://kunneaa.github.io/power-bi-report-map/#page-3" data-vi="Xem bố cục Power BI">Power BI layout</a><a href="https://github.com/Kunneaa/power-bi-report-map" data-vi="Mã đọc bố cục">Layout extractor</a></div></div>
+<div class="research-results">
+<div class="metric-controls"><h3 data-vi="Sai số theo tuần">Weekly errors</h3><div><button type="button" aria-pressed="true" id="wape">WAPE</button><button type="button" aria-pressed="false" id="rmse">RMSE</button></div></div>
+<p class="note" id="metric-note"></p>
+<table><thead><tr><th data-vi="Tuần năm 2024">Week in 2024</th><th data-vi="Mùa vụ">Seasonal naïve</th><th>ETS</th><th>LightGBM</th></tr></thead><tbody id="weeks"></tbody></table>
+<p class="copy" id="finding" aria-live="polite"></p>
+<p class="note"><span data-vi="Tôi chọn mẫu và tính sai số từ dữ liệu của Dingdong-Inc." >I sampled the series and computed errors using data from Dingdong-Inc.</span> <a href="https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K">FreshRetailNet-50K</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div></div></section>
 <section class="box block two" id="research">
 <div><p class="kicker" data-vi="Nghiên cứu hệ gợi ý">Recommender systems research</p>
 <h2 data-vi="Bài báo nào nên có trong danh sách đọc?">Which papers belong on the reading list?</h2>
@@ -106,14 +121,15 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 </tbody></table>
 <p class="note" data-vi="Điểm kết hợp độ liên quan và độ bao phủ. AVG5S dẫn đầu khi đánh giá nội bộ. Science vượt lên trên 298 bài kiểm định. Cần thử thêm với người đọc và bộ bài báo khác để biết kết quả có lặp lại hay không.">The score balances relevance and coverage. AVG5S led locally. Science led on 298 held-out papers. We would need more readers and new papers to know whether the pattern holds.</p>
 </div></section>
-<section id="projects" class="box block"><p class="kicker" data-vi="Dự án và thành tích">Projects &amp; recognition</p><h2 data-vi="Dự báo và nghiên cứu định lượng">Forecasting &amp; quantitative research</h2>
-<div class="showcase">
-<article class="row"><h3 data-vi="Dự báo bán lẻ">Retail forecasting</h3><p data-vi="Tôi tách phần đánh giá dự báo bảy ngày khỏi phần theo dõi hết hàng. Bản xem công khai tái hiện bố cục 56 thành phần trên năm trang Power BI.">I separated seven-day forecast evaluation from stockout monitoring. Explore the layout of 56 components across five Power BI pages.</p><a href="https://kunneaa.github.io/power-bi-report-map/#page-3" data-vi="Xem bố cục">Explore report</a></article>
-
-<article class="row"><h3>WorldQuant Challenge</h3><p data-vi="Tôi đạt hạng Gold trên WorldQuant BRAIN vào tháng 12/2026 trong quá trình nghiên cứu định lượng độc lập.">I reached Gold Level on WorldQuant BRAIN in December 2026 through independent quantitative research.</p><a href="https://github.com/Kunneaa/Kunneaa/blob/main/assets/worldquant-challenge-gold.pdf" data-vi="Xem chứng chỉ">View certificate</a></article>
+<section class="work" id="quant"><div class="box block two">
+<div><p class="kicker" data-vi="Nghiên cứu định lượng độc lập">Independent quantitative research</p><h2 data-vi="Sau nhiều lần thử, kết quả tốt nhất còn đáng tin đến đâu?">How much should I trust the best backtest?</h2></div>
+<div><h3>WorldQuant Challenge · Gold</h3>
+<p class="copy" data-vi="Thử nhiều biến thể của một tín hiệu làm tăng cơ hội gặp một kết quả đẹp do ngẫu nhiên. Tôi viết các phép kiểm tra bằng Python để xem tương quan giữa các lần thử ảnh hưởng thế nào đến số phép thử độc lập tương đương, và chi phí giao dịch làm thay đổi tỷ lệ Sharpe ra sao khi danh mục có vòng quay cao.">Trying more variants of a signal raises the chance of a good result by luck. I wrote Python checks to estimate how many independent trials the variants represent, given their correlations, and how trading costs affect the Sharpe ratio as turnover rises.</p>
+<p class="note" data-vi="Tôi đạt hạng Gold trong WorldQuant Challenge trên nền tảng WorldQuant BRAIN vào tháng 12/2026.">I reached Gold Level in the WorldQuant Challenge on WorldQuant BRAIN in December 2026.</p>
+<div class="links"><a href="https://github.com/Kunneaa/Kunneaa/blob/main/assets/worldquant-challenge-gold.pdf" data-vi="Xem chứng chỉ">View certificate</a></div></div>
 </div></section>
 </main>
-<footer class="dark"><div class="box"><div><strong data-vi="Nguyễn Trần Gia Bảo">Nguyen Tran Gia Bao</strong><p data-vi="Sinh viên Khoa học Máy tính tại ĐH Bách khoa TP.HCM. Tôi quan tâm đến phân tích dữ liệu tài chính và vận hành.">Computer Science student at HCMUT in Ho Chi Minh City. I’m interested in data analyst and BI roles in finance and operations.</p></div>
+<footer class="dark"><div class="box"><div><strong data-vi="Nguyễn Trần Gia Bảo">Nguyen Tran Gia Bao</strong><p data-vi="Tôi học Khoa học Máy tính tại ĐH Bách khoa TP.HCM và quan tâm đến các vị trí Data Science và Business Analytics trong bán lẻ, tài chính và vận hành.">I study Computer Science at HCMUT in Ho Chi Minh City. I’m interested in data science and business analytics roles in retail, finance and operations.</p></div>
 <nav><a href="https://www.linkedin.com/in/kunne/">LinkedIn</a><a href="https://github.com/Kunneaa">GitHub</a></nav></div></footer>
 <script>
 'use strict';
@@ -158,6 +174,30 @@ function reconcile(){
  $('inject').setAttribute('aria-pressed',String(errors));
  $('explain').textContent=errors?phrase('Invoice 01 is $1 short. The credit memo is $1 too high. They cancel out in the total, but both documents need review.','Hóa đơn 01 thiếu 1 USD. Phiếu ghi có cao hơn 1 USD. Hai sai lệch triệt tiêu khi cộng tổng nhưng cả hai chứng từ đều cần kiểm tra.'):phrase('All three documents match. Try introducing two offsetting errors in the customer ledger.','Cả ba chứng từ đều khớp. Hãy thử tạo hai sai lệch ngược chiều trên sổ khách hàng.');
 }
+const errorsByWeek = [[[0.4479732603, 0.3615850284, 0.3680079817], [0.7757224563, 0.61880122, 0.7103571222]], [[0.4169556385, 0.3552654097, 0.351419524], [0.7128109536, 0.5810801954, 0.6109530046]], [[0.4229855821, 0.3536837432, 0.343316596], [0.7071456865, 0.5913366542, 0.5917277249]], [[0.4490876025, 0.3904486814, 0.3734138452], [0.757620804, 0.7169154951, 0.6507659834]], [[0.4255870486, 0.3696714619, 0.3618912555], [0.8016502432, 0.7027510355, 0.6864529959]]];
+let metric=0;
+function forecastTable(value){
+ metric=value;
+ const dates=vi?['15–21/5','22–28/5','29/5–4/6','5–11/6','19–25/6']:['May 15–21','May 22–28','May 29–Jun 4','Jun 5–11','Jun 19–25'];
+ $('wape').setAttribute('aria-pressed',String(!metric));
+ $('rmse').setAttribute('aria-pressed',String(!!metric));
+ $('metric-note').textContent=metric?phrase('RMSE gives larger misses more weight. Lower is better. The last row is the test week.','RMSE phạt nặng hơn các sai số lớn. Càng thấp càng tốt. Hàng cuối là tuần kiểm định.'):phrase('WAPE divides total absolute error by total recorded sales. Lower is better. The last row is the test week.','WAPE bằng tổng sai số tuyệt đối chia cho tổng lượng bán ghi nhận. Càng thấp càng tốt. Hàng cuối là tuần kiểm định.');
+ $('weeks').replaceChildren();
+ errorsByWeek.forEach((week,i)=>{
+  const row=$('weeks').insertRow();
+  const th=document.createElement('th');th.scope='row';th.textContent=dates[i];row.append(th);
+  const values=week[metric],best=Math.min(...values);
+  values.forEach(v=>{
+   const cell=row.insertCell();
+   const label=metric?v.toFixed(4):(100*v).toFixed(2)+'%';
+   const el=v===best?cell.appendChild(document.createElement('strong')):cell;
+   el.textContent=vi?label.replace('.',','):label;
+  });
+ });
+ $('finding').textContent=metric?phrase('ETS had the lowest RMSE in the first three weeks. The third week was close (0.5913 vs 0.5917). LightGBM still led in the held-out week.','ETS có RMSE thấp nhất trong ba tuần đầu. Tuần thứ ba chênh lệch rất nhỏ (0,5913 và 0,5917). LightGBM vẫn dẫn đầu ở tuần kiểm định.'):phrase('LightGBM had the lowest WAPE in four of five weeks. In the test week it beat the seasonal naïve baseline by 6.37 percentage points and ETS by 0.78 points.','LightGBM có WAPE thấp nhất ở bốn trong năm tuần. Trong tuần kiểm định, WAPE thấp hơn mô hình mùa vụ đơn giản 6,37 điểm phần trăm và thấp hơn ETS 0,78 điểm.');
+}
+$('wape').addEventListener('click',()=>forecastTable(0));
+$('rmse').addEventListener('click',()=>forecastTable(1));
 function language(next){
  vi=next;
  document.documentElement.lang=vi?'vi':'en';
@@ -166,8 +206,8 @@ function language(next){
  $('lang').textContent=phrase('VI','EN');
  $('lang').setAttribute('aria-label',phrase('Tiếng Việt','English'));
  document.querySelector('table').setAttribute('aria-label',phrase('Example documents in USD','Chứng từ giả lập bằng USD'));
- document.title=phrase('Nguyen Tran Gia Bao | ERP Data Analyst','Nguyễn Trần Gia Bảo | Phân tích dữ liệu ERP');
- chart(selected);reconcile();
+ document.title=phrase('Nguyen Tran Gia Bao | Data Science','Nguyễn Trần Gia Bảo | Data Science');
+ chart(selected);reconcile();forecastTable(metric);
 }
 translatable.forEach(el=>el.dataset.en=el.textContent);
 bars.forEach((bar,i)=>bar.addEventListener('click',()=>chart(i)));

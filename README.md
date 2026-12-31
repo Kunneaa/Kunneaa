@@ -1,8 +1,19 @@
-[![Nguyen Tran Gia Bao · ERP and data analytics · Dynamics NAV, SQL Server, Power BI and Python](assets/portfolio.png)](https://kunneaa.github.io/Kunneaa/)
+[![Nguyen Tran Gia Bao · Data Science · Business and ERP analytics, retail forecasting and quantitative research](assets/portfolio.png)](https://kunneaa.github.io/Kunneaa/)
 
-[**Interactive portfolio**](https://kunneaa.github.io/Kunneaa/) · [Tiếng Việt](https://kunneaa.github.io/Kunneaa/?lang=vi) · [ERP case study (PDF)](assets/erp-reconciliation.pdf) · [SQL example](examples/sales-to-receivables.sql) · [LinkedIn](https://www.linkedin.com/in/kunne/)
+[**Interactive portfolio**](https://kunneaa.github.io/Kunneaa/) · [Tiếng Việt](https://kunneaa.github.io/Kunneaa/?lang=vi) · [LinkedIn](https://www.linkedin.com/in/kunne/) · [WorldQuant Challenge Gold](assets/worldquant-challenge-gold.pdf)
 
-I’m Bao, a Computer Science student at HCMUT. One question runs through my ERP work. **How can two reports disagree when both are right?** I work with SQL Server, Python and Power BI to trace the difference back to the transactions and the rules each team uses.
+I’m Bao, a Computer Science student at HCMUT. I work on **data science for business decisions** with SQL, Python and Power BI. My first question is usually *what does this number leave out?* A sales total can hide two posting errors. A week of low sales can mean the shelf was empty.
+
+### Selected work
+
+| Question | What I found | Explore |
+| --- | --- | --- |
+| **Retail forecasting** · Which model should we use for next week’s sales? | Across 5,000 store–product pairs, LightGBM had **36.19% WAPE** on the held-out week, against 36.97% for ETS and 42.56% for a seasonal naïve forecast. When I gave large misses more weight, the winner changed in two earlier weeks. | [Compare five weeks](https://kunneaa.github.io/Kunneaa/#forecast) |
+| **Business analytics** · Can the month balance while individual invoices are wrong? | Yes. I check the ledger at both levels. In my SQL example, two offsetting errors leave the total unchanged and both documents get flagged. | [Try it](https://kunneaa.github.io/Kunneaa/#case) · [Run the SQL](examples/sales-to-receivables.sql) |
+| **Recommender systems** · Can a screening rule matter if the top 264 papers stay the same? | Our two lists first differed at rank 265. The rule that led locally fell behind on held-out data. I worked on combining five title encoders, screening and prediction checks. | [Reproduce the comparison](https://github.com/Kunneaa/data-mining) · [Results](https://kunneaa.github.io/Kunneaa/#research) |
+| **Quantitative research** · How much confidence should I put in the best backtest? | I built Python checks for trading costs, turnover and the number of correlated trials. I reached **Gold Level in the WorldQuant Challenge** in December 2026. | [Research notes](https://kunneaa.github.io/Kunneaa/#quant) · [Certificate](assets/worldquant-challenge-gold.pdf) |
+
+For the retail study I forecast observed sales, including days with stockouts. I calculated the metrics on a subset of Dingdong-Inc’s [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). My [Power BI layout viewer](https://kunneaa.github.io/power-bi-report-map/#page-3) shows how I separated forecast evaluation from stockout monitoring.
 
 ### ERP analytics with Microsoft Dynamics NAV
 
@@ -18,12 +29,6 @@ I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts R
 I also checked for duplicate keys and unmatched records during refresh. Across reports, I compared shared measures such as open orders and cost of goods sold. Each Power BI report shows the latest reconciliation status.
 
 **[Try the reconciliation](https://kunneaa.github.io/Kunneaa/#case)** and introduce two offsetting errors. The total still matches, but the document check catches both. You can also run the [SQL example](examples/sales-to-receivables.sql) in SQLite or read the [one-page walkthrough](assets/erp-reconciliation.pdf). The example uses fictional data. Company records and internal queries remain private.
-
-### Other analytics projects
-
-- **[Retail forecasting](https://kunneaa.github.io/power-bi-report-map/#page-3)** · I separated seven-day forecast evaluation from stockout monitoring so that a day with limited supply is visible when reviewing sales. My [layout extractor](https://github.com/Kunneaa/power-bi-report-map) maps 56 components across five Power BI pages.
-- **[Personalized paper recommendation](https://github.com/Kunneaa/data-mining)** · Can a screening rule change the result even if the top recommendations stay the same? I worked on averaging five title encoders, the Science screening rule and prediction checks. Our two lists of 346 papers agreed through rank 264, yet the stronger method on local data fell behind on the held-out split. [Compare the two lists](https://kunneaa.github.io/Kunneaa/#research).
-- **Quantitative research** · I reached **Gold Level in the WorldQuant Challenge** on WorldQuant BRAIN in December 2026. [View my certificate](assets/worldquant-challenge-gold.pdf).
 
 <details>
 <summary>More projects and engineering checks</summary>
