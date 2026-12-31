@@ -61,6 +61,17 @@ class PublishedProfile(unittest.TestCase):
             "11cd1c8ac313e59421bdc70189495576dcb74d7911da02da1e6f80829340c955",
         )
 
+    def test_public_cv(self):
+        cv = Path("docs/Bao_Nguyen_Tran_Gia_CV.pdf")
+        public_url = "https://kunneaa.github.io/Kunneaa/" + cv.name
+        for page in ("README.md", "docs/index.html"):
+            self.assertIn(public_url, Path(page).read_text())
+        # Only the reviewed public copy belongs in this repository.
+        self.assertEqual(
+            hashlib.sha256(cv.read_bytes()).hexdigest(),
+            "e1b834dcecd6574acd6eb638c2f8452e8495e8c761ed8cd9310805ee6bf804fb",
+        )
+
     def test_reconciliation(self):
         query = Path("examples/sales-to-receivables.sql").read_text()
         db = sqlite3.connect(":memory:")
@@ -86,5 +97,6 @@ class PublishedProfile(unittest.TestCase):
         allow = {"Engineering-checks.md", "README.md", "checks.json", "test_portfolio.py", ".gitignore",
                  ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py",
                  "assets/worldquant-challenge-gold.pdf", "assets/erp-reconciliation.pdf",
-                 "examples/sales-to-receivables.sql", "docs/index.html", "docs/preview.png"}
+                 "examples/sales-to-receivables.sql", "docs/index.html", "docs/preview.png",
+                 "docs/Bao_Nguyen_Tran_Gia_CV.pdf"}
         self.assertFalse(set(files) - allow)

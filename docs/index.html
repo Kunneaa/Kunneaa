@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102f36">
-<title>Nguyen Tran Gia Bao | Data Science</title>
-<meta name="description" content="Nguyen Tran Gia Bao’s data science portfolio. Compare retail forecasts, reconcile ERP transactions with SQL and explore research on paper recommendations and quantitative signals.">
-<meta property="og:title" content="Nguyen Tran Gia Bao | Data Science">
+<title>Nguyen Tran Gia Bao | Data Analyst &amp; Business Intelligence</title>
+<meta name="description" content="Data analyst in Ho Chi Minh City. View my CV, explore SQL and Power BI work with Microsoft Dynamics NAV, and compare seven-day retail forecasts.">
+<meta property="og:title" content="Nguyen Tran Gia Bao | Data Analyst &amp; Business Intelligence">
 <meta property="og:description" content="Try a document-level SQL check, compare five weeks of retail forecasts and see why two recommendation methods trade places on held-out data.">
 <meta property="og:image" content="https://kunneaa.github.io/Kunneaa/preview.png">
 <meta property="og:type" content="website">
@@ -48,21 +48,22 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 @media(max-width:370px){.bar b{font-size:.76rem}.bar span{font-size:.78rem}h1{font-size:3rem}header nav a:first-child{display:none}.box{width:91%}.actions{font-size:.95rem}.pair{align-items:start}}
 .research-results .copy{margin:16px 0 12px}.research-results td strong{color:var(--teal)}.research-results .note{margin-top:18px}
 #research{border-top:1px solid var(--rule)}.metric-controls,.metric-controls div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.metric-controls div{gap:0;border:1px solid var(--teal);border-radius:6px}.metric-controls button{padding:7px 12px;letter-spacing:.03em;font:600 .95rem var(--mono);border-radius:4px;color:var(--teal)}.metric-controls button[aria-pressed=true]{background:var(--teal);color:white}#metric-note{margin:16px 0 10px}#weeks th{white-space:nowrap}#weeks tr:last-child{background:#e7f1ec}#weeks tr:last-child th{font-weight:600}.research-results #finding{font-size:1.02rem}
-@media(max-width:760px){header .desk{display:none}header nav{font-size:.87rem;gap:15px}}@media(max-width:590px){header .box{height:auto;flex-direction:column;align-items:start;gap:10px;padding:15px 0 12px}header nav{width:100%;justify-content:space-between;gap:6px}header nav a:first-child{display:block}.metric-controls button{padding:7px 9px;font-size:.86rem}.hero{padding-top:29px}#weeks td,#weeks th{font-size:.85rem}#forecast thead th{font-size:.8rem}#forecast table{table-layout:fixed}#forecast table th:first-child{width:30%}.actions{gap:14px;font-size:.93rem}.actions .primary{padding:11px 14px}}@media(max-width:360px){#weeks td,#weeks th,#forecast thead th{font-size:.75rem}}
+@media(max-width:830px){header .desk{display:none}header nav{font-size:.87rem;gap:15px}}@media(max-width:680px){header .box{height:auto;flex-direction:column;align-items:start;gap:10px;padding:15px 0 12px}header nav{width:100%;justify-content:space-between;gap:6px}header nav a:first-child{display:block}.metric-controls button{padding:7px 9px;font-size:.86rem}.hero{padding-top:29px}#weeks td,#weeks th{font-size:.85rem}#forecast thead th{font-size:.8rem}#forecast table{table-layout:fixed}#forecast table th:first-child{width:30%}.actions{gap:14px;font-size:.93rem}.actions .primary{padding:11px 14px}}@media(max-width:360px){#weeks td,#weeks th,#forecast thead th{font-size:.75rem}}
+@media(max-width:440px){header nav{font-size:.78rem}header nav a[href="#trade"]{display:none}.actions{column-gap:18px;row-gap:14px}.hero .kicker{font-size:.77rem;letter-spacing:.06em}}
 </style>
 </head>
 <body>
 <a class="skip" href="#case" data-vi="Đến ví dụ đối soát">Skip to example</a>
 <header class="dark"><div class="box">
 <a class="logo" href="#top" aria-label="Kunneaa"><svg width="36" height="30" viewBox="0 0 36 30" aria-hidden="true"><path fill="#87e4d0" d="M0 9h7v20H0zM9 5h7v4H9zM18 1h7v4h-7z"/><path fill="#ffc278" d="M27 5h7v6h-7z"/><path fill="#fff" d="M27 13h7v16h-7z"/></svg>Kunneaa</a>
-<nav><a href="#case">ERP</a><a href="#forecast" data-vi="Dự báo">Forecasting</a><a href="#research" data-vi="Hệ gợi ý">Ranking</a><a href="#quant">Quant</a><a class="desk" href="https://www.linkedin.com/in/kunne/">LinkedIn</a><button type="button" id="lang" aria-label="Tiếng Việt">VI</button></nav>
+<nav><a href="#case">ERP</a><a href="#forecast" data-vi="Dự báo">Forecasting</a><a href="#trade" data-vi="Thương mại">Trade</a><a href="#research" data-vi="Hệ gợi ý">Ranking</a><a href="#quant">Quant</a><a class="desk" href="https://www.linkedin.com/in/kunne/">LinkedIn</a><button type="button" id="lang" aria-label="Tiếng Việt">VI</button></nav>
 </div></header>
 <main id="top">
 <section class="dark"><div class="hero box">
-<div><p class="kicker">Data Science</p>
+<div><p class="kicker" data-vi="Phân tích dữ liệu &amp; BI">Data Analyst / Business Intelligence</p>
 <h1 id="name">Nguyen Tran <br>Gia Bao</h1>
-<p class="lead" data-vi="Khi doanh số giảm, tôi muốn biết nhu cầu giảm hay kệ hàng đã trống. Tôi dùng SQL và Python để kiểm tra từng giả định trong phân tích ERP, dự báo bán lẻ, hệ gợi ý và nghiên cứu định lượng.">When sales fall, I want to know whether demand fell or the shelves were empty. I use SQL and Python to test assumptions like these in ERP analytics, retail forecasting, recommender systems and quantitative research.</p>
-<div class="actions"><a class="primary" href="#forecast" data-vi="So sánh dự báo">Compare forecasts</a><a href="#case" data-vi="Thử đối soát ERP">Try the ERP check</a><a href="https://github.com/Kunneaa">GitHub</a></div></div>
+<p class="lead" data-vi="Vì sao tổng tháng khớp mà từng hóa đơn vẫn sai? Tôi dùng SQL Server, Power BI và Python để tìm chênh lệch trong dữ liệu ERP, xác định khoản nợ cần ưu tiên và dự báo lượng bán cho từng cửa hàng.">How can the month balance when individual invoices are wrong? I use SQL Server, Power BI and Python to reconcile ERP records, prioritize collections and forecast retail sales.</p>
+<div class="actions"><a class="primary" id="cv" href="https://kunneaa.github.io/Kunneaa/Bao_Nguyen_Tran_Gia_CV.pdf" data-vi="Xem CV (PDF)">View CV (PDF)</a><a href="#case" data-vi="Thử đối soát ERP">Try the ERP check</a><a href="#forecast" data-vi="Dự báo">Forecasts</a></div></div>
 <figure aria-labelledby="chart-title">
 <figcaption class="legend"><span id="chart-title" data-vi="ERP · Từ tiền hàng đến bán chịu">ERP · From item sales to credit sales</span><small data-vi="Số liệu giả lập · USD">Sample data · USD</small></figcaption>
 <div class="plot" role="group" aria-labelledby="chart-title">
@@ -85,10 +86,11 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <p id="explain" class="note"></p>
 </div></section>
 <section class="work" id="work"><div class="box block two">
-<div><p class="kicker">Microsoft Dynamics NAV</p><h2 data-vi="Bốn phòng ban, bốn câu hỏi">Four teams, four reporting questions</h2>
-<p class="copy" data-vi="Tôi xây dựng bốn báo cáo Power BI gồm 16 trang. Tôi truy vấn dữ liệu ERP bằng SQL Server ở chế độ chỉ đọc, định nghĩa chỉ số bằng DAX và dùng Python đối chiếu với sổ kế toán. Mỗi báo cáo hiển thị trạng thái đối soát gần nhất.">I built four Power BI reports with 16 pages. I queried ERP data through a read-only SQL Server connection, defined measures in DAX and used Python to reconcile them to the ledgers. Each report shows the latest check status.</p></div>
+<div><p class="kicker">Microsoft Dynamics NAV</p><h2 data-vi="Bốn báo cáo phục vụ quyết định nào?">What decisions do the reports support?</h2>
+<p class="copy" data-vi="Tại 2AE Ventures, tôi xây dựng bốn báo cáo Power BI về bán hàng, tồn kho, công nợ phải thu và phải trả. Tôi đọc dữ liệu Microsoft Dynamics NAV qua SQL Server, định nghĩa chỉ số bằng DAX và tự động hóa 13 phép đối soát công nợ phải thu bằng Python.">At 2AE Ventures, I built four Power BI reports covering sales, inventory, receivables and payables. I queried Microsoft Dynamics NAV through SQL Server, defined shared measures in DAX and automated 13 accounts receivable checks in Python.</p></div>
 <div class="issues">
-<details open><summary data-vi="Khi bàn giao khách hàng, doanh số cũ thuộc về ai?">Who gets credit after a customer changes hands?</summary><p data-vi="Tôi ghi nhận doanh số theo nhân viên trên chứng từ lúc bán. Danh sách thu hồi nợ lại dùng người đang phụ trách khách hàng. Nhờ vậy, việc đổi người phụ trách không làm thay đổi kết quả kỳ trước.">I attributed past sales to the salesperson on the posted document. For collection tasks, I used the customer’s current account owner. Reassigning a customer leaves last quarter’s sales history intact.</p></details>
+<details open><summary data-vi="Hôm nay nên liên hệ khách hàng nào trước?">Which customers should we call first?</summary><p data-vi="Tôi lập danh sách ưu tiên theo dư nợ và số ngày quá hạn. Danh sách phân biệt khách cần nhắc thanh toán, khách cần gọi trong tuần và trường hợp cần báo cấp quản lý.">I built a collections worklist that uses the outstanding balance and days past due to show which accounts need a reminder, a call this week or a manager’s attention.</p></details>
+<details><summary data-vi="Khi bàn giao khách hàng, doanh số cũ thuộc về ai?">Who gets credit after a customer changes hands?</summary><p data-vi="Tôi ghi nhận doanh số theo nhân viên trên chứng từ lúc bán. Danh sách thu hồi nợ lại dùng người đang phụ trách khách hàng. Nhờ vậy, việc đổi người phụ trách không làm thay đổi kết quả kỳ trước.">I attributed past sales to the salesperson on the posted document. For collection tasks, I used the customer’s current account owner. Reassigning a customer leaves last quarter’s sales history intact.</p></details>
 <details><summary data-vi="Một lần chuyển kho thực sự di chuyển bao nhiêu hàng?">How much stock moved in one transfer?</summary><p data-vi="Một lần chuyển qua kho trung chuyển có nhiều bút toán. Tôi chỉ tính lượng xuất tại kho nguồn một lần, rồi kiểm tra riêng số lượng tồn cuối kỳ và giá trị tồn kho.">A transfer through an in-transit location generates several entries. I counted the outbound movement at the source warehouse once and checked closing quantities and inventory values separately.</p></details>
 <details><summary data-vi="Vì sao nợ quá hạn tăng trong tuần?">Why did overdue receivables rise this week?</summary><p data-vi="Tôi so sánh dư nợ từng khách ở hai ngày chốt, tách hóa đơn mới, khoản đã thu và số dư vừa chuyển sang nhóm tuổi nợ cao hơn. Nhờ vậy có thể nhận ra khi nợ cũ quá hạn dù khách không mua thêm.">I compared customer balances seven days apart and separated new invoices, collections and balances moving into older aging buckets. An existing invoice can cross an overdue threshold even when the customer makes no new purchase.</p></details>
 <details><summary data-vi="Vì sao công nợ phải trả lệch sổ cái?">Why do payables differ from the general ledger?</summary><p data-vi="Tôi tính lại số dư nhà cung cấp tại ngày cuối tháng theo ngày ghi sổ. Sau khi tách các bút toán ghi thẳng vào sổ cái, tôi đánh dấu phần còn lệch để kế toán kiểm tra chứng từ.">I rebuilt month-end vendor balances by posting date, isolated entries posted directly to the general ledger and flagged the remaining difference for review.</p></details>
@@ -96,7 +98,7 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <section id="projects"><div class="box block two" id="forecast">
 <div><p class="kicker" data-vi="Dự báo bán lẻ · 7 ngày">Retail forecasting · 7 days</p>
 <h2 data-vi="Nếu sai số lớn gây thiệt hại nhiều hơn, bạn chọn mô hình nào?">Which model would you pick if large misses cost more?</h2>
-<p class="copy" data-vi="Tôi dự báo lượng bán ghi nhận cho 5.000 cặp cửa hàng và sản phẩm. Mỗi tuần có 35.000 quan sát, tính cả ngày hết hàng. Khi kệ trống, lượng bán không cho biết khách còn muốn mua bao nhiêu.">I forecast recorded sales for 5,000 store–product pairs. Each week covers 35,000 observations, including stockouts. When the shelf is empty, sales alone can’t tell us how much more shoppers would have bought.</p>
+<p class="copy" data-vi="Tôi dùng DuckDB kiểm tra 4,85 triệu bản ghi theo 25 quy tắc trước khi dự báo lượng bán ghi nhận cho 5.000 cặp cửa hàng và sản phẩm. Mỗi tuần có 35.000 quan sát, tính cả ngày hết hàng. Khi kệ trống, lượng bán không cho biết khách còn muốn mua bao nhiêu.">I ran 25 checks on 4.85 million daily records in DuckDB and forecast recorded sales for 5,000 store–product pairs. Each week covers 35,000 observations, including stockouts. When the shelf is empty, sales alone can’t tell us how much more shoppers would have bought.</p>
 <p class="copy" data-vi="Tôi đánh giá cuốn chiếu trên bốn tuần rồi kiểm tra trên một tuần giữ riêng. Hãy đổi thước đo để xem khi nào ETS và LightGBM đổi thứ hạng.">I used four rolling validation weeks and kept a later week for testing. Switch the error metric to see when ETS and LightGBM trade places.</p>
 <div class="links"><a href="https://kunneaa.github.io/power-bi-report-map/#page-3" data-vi="Xem bố cục Power BI">Power BI layout</a><a href="https://github.com/Kunneaa/power-bi-report-map" data-vi="Mã đọc bố cục">Layout extractor</a></div></div>
 <div class="research-results">
@@ -106,10 +108,18 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <p class="copy" id="finding" aria-live="polite"></p>
 <p class="note"><span data-vi="Tôi chọn mẫu và tính sai số từ dữ liệu của Dingdong-Inc." >I sampled the series and computed errors using data from Dingdong-Inc.</span> <a href="https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K">FreshRetailNet-50K</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 </div></div></section>
+<section id="trade" class="work"><div class="box block two">
+<div><p class="kicker" data-vi="Thương mại Việt Nam – Hoa Kỳ">Vietnam–US trade analytics</p>
+<h2 data-vi="Hai mức giá này có so sánh được không?">Can we compare these two supplier prices?</h2>
+<p class="copy" data-vi="Tôi góp phần chuẩn hóa 57.336 bản ghi hải quan từ 37 nguồn bằng Python. Mỗi dòng đều giữ tên tệp, tên trang tính và số dòng gốc để người phân tích có thể tìm lại chứng từ khi giá có dấu hiệu bất thường.">I helped standardize 57,336 customs records from 37 sources in Python. Each record keeps its workbook, sheet and row number so an analyst can trace an unusual price back to the source.</p></div>
+<div><h3 data-vi="Kiểm tra đơn vị trước khi xếp hạng">Check the units before ranking suppliers</h3>
+<p class="copy" data-vi="Giả sử hai lô cùng loại hàng đều có giá 100 USD. Lô A nặng 50 kg và lô B nặng 50 pound. Khi quy về cùng đơn vị, giá lần lượt là 0,91 USD và 2,00 USD mỗi pound.">Suppose two shipments of the same product each cost $100. One weighs 50 kilograms, the other 50 pounds. Once both weights are in pounds, the prices are $0.91 and $2.00 per pound.</p>
+<p class="note" data-vi="Ví dụ giả lập. Tôi kiểm tra đơn vị khối lượng và đánh dấu mô tả sản phẩm chưa rõ để rà soát trước khi so sánh giá.">Illustrative figures. I checked weight units and flagged ambiguous product descriptions for review before comparing supplier prices.</p></div>
+</div></section>
 <section class="box block two" id="research">
 <div><p class="kicker" data-vi="Nghiên cứu hệ gợi ý">Recommender systems research</p>
 <h2 data-vi="Bài báo nào nên có trong danh sách đọc?">Which papers belong on the reading list?</h2>
-<p class="copy" data-vi="Nhóm tôi nghiên cứu cách chọn bài cho một người đọc đã đánh giá 2.494 bài báo. Tôi phụ trách kết hợp dự đoán của năm mô hình mã hóa tiêu đề, xây dựng quy tắc sàng lọc Science và kiểm tra kết quả.">Our team studied how to recommend papers to a reader with 2,494 prior ratings. I averaged predictions from five title encoders, worked on the Science screening rule and checked the final predictions.</p>
+<p class="copy" data-vi="Tôi dẫn dắt nhóm năm người nghiên cứu cách chọn bài cho một người đọc đã đánh giá 2.494 bài báo. Tôi phụ trách kết hợp dự đoán của năm mô hình mã hóa tiêu đề, xây dựng quy tắc sàng lọc Science và kiểm tra kết quả.">I led a five-person team studying how to recommend papers to a reader with 2,494 prior ratings. I averaged predictions from five title encoders, worked on the Science screening rule and checked the final predictions.</p>
 <div class="links"><a href="https://github.com/Kunneaa/data-mining" data-vi="Kiểm tra bằng Python">Verify with Python</a><a href="https://github.com/Kunneaa/data-mining/blob/main/REPORT.md#55-submission-record" data-vi="Đọc nghiên cứu">Read the study</a></div>
 </div>
 <div class="research-results">
@@ -129,8 +139,8 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <div class="links"><a href="https://github.com/Kunneaa/Kunneaa/blob/main/assets/worldquant-challenge-gold.pdf" data-vi="Xem chứng chỉ">View certificate</a></div></div>
 </div></section>
 </main>
-<footer class="dark"><div class="box"><div><strong data-vi="Nguyễn Trần Gia Bảo">Nguyen Tran Gia Bao</strong><p data-vi="Tôi học Khoa học Máy tính tại ĐH Bách khoa TP.HCM và quan tâm đến các vị trí Data Science và Business Analytics trong bán lẻ, tài chính và vận hành.">I study Computer Science at HCMUT in Ho Chi Minh City. I’m interested in data science and business analytics roles in retail, finance and operations.</p></div>
-<nav><a href="https://www.linkedin.com/in/kunne/">LinkedIn</a><a href="https://github.com/Kunneaa">GitHub</a></nav></div></footer>
+<footer class="dark"><div class="box"><div><strong data-vi="Nguyễn Trần Gia Bảo">Nguyen Tran Gia Bao</strong><p data-vi="Tôi học Khoa học Máy tính tại ĐH Bách khoa TP.HCM và quan tâm đến các vị trí phân tích dữ liệu và BI trong bán lẻ, tài chính và vận hành.">I study Computer Science at HCMUT in Ho Chi Minh City. I’m interested in data analyst and business intelligence roles in retail, finance and operations.</p></div>
+<nav><a href="https://kunneaa.github.io/Kunneaa/Bao_Nguyen_Tran_Gia_CV.pdf">CV (PDF)</a><a href="https://www.linkedin.com/in/kunne/">LinkedIn</a><a href="https://github.com/Kunneaa">GitHub</a></nav></div></footer>
 <script>
 'use strict';
 const $ = id => document.getElementById(id);
@@ -206,7 +216,7 @@ function language(next){
  $('lang').textContent=phrase('VI','EN');
  $('lang').setAttribute('aria-label',phrase('Tiếng Việt','English'));
  document.querySelector('table').setAttribute('aria-label',phrase('Example documents in USD','Chứng từ giả lập bằng USD'));
- document.title=phrase('Nguyen Tran Gia Bao | Data Science','Nguyễn Trần Gia Bảo | Data Science');
+ document.title=phrase('Nguyen Tran Gia Bao | Data Analyst & Business Intelligence','Nguyễn Trần Gia Bảo | Phân tích dữ liệu & BI');
  chart(selected);reconcile();forecastTable(metric);
 }
 translatable.forEach(el=>el.dataset.en=el.textContent);
