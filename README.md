@@ -18,7 +18,7 @@ For the retail study I forecast observed sales, including days with stockouts. I
 
 ### ERP analytics with Microsoft Dynamics NAV
 
-At **2AE Ventures**, a member of D&T Foods Inc., I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I queried Microsoft Dynamics NAV through SQL Server, defined shared KPIs in DAX and automated **13 accounts receivable checks** in Python. These cover month-end balances, aging and weekly changes in overdue invoices.
+At **2AE Ventures**, I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I queried Microsoft Dynamics NAV through SQL Server, defined shared KPIs in DAX and automated **13 accounts receivable checks** in Python. These cover month-end balances, aging and weekly changes in overdue invoices.
 
 | Question from the business | How I handled it |
 | --- | --- |
