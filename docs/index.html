@@ -46,13 +46,14 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 @media(max-width:820px){.hero,.two{display:grid;grid-template-columns:1fr;gap:44px}.hero{padding:48px 0 42px}h1{font-size:clamp(3.6rem,10.8vw,5.2rem)}h1 br{display:block}.lead{max-width:36em}.plot{height:235px}#detail{min-height:3em}.block{padding:58px 0}.row{grid-template-columns:1fr auto;gap:12px 18px}.row p{grid-column:1/-1}.row a{grid-column:2;grid-row:1}.actions{margin-top:22px}.box{width:89%}header .box{height:68px}.two .copy{max-width:none}.legend small{max-width:45%}}
 @media(max-width:540px){nav{gap:17px;font-size:.9rem}header .desk{display:none}h1 br{display:block}.hero{padding-top:44px}.lead{font-size:1.08rem}.bar b{font-size:.86rem}.bar span{font-size:.84rem}.plot{height:204px;margin-top:16px}.legend{font-size:1rem;display:grid;gap:3px}.legend small{font-size:.82rem;max-width:none;text-align:left}.row{display:block}.row p{margin:13px 0}.row a{text-align:left}th,td{font-size:.91rem;padding:12px 3px}thead th{font-size:.84rem}.pair{gap:12px;flex-wrap:wrap}.result{font-size:.87rem}.toggle{font-size:.94rem}.kicker{font-size:.81rem}.actions{gap:18px}.primary{padding:12px 17px}.logo{font-size:1.05rem}.logo svg{width:29px}#detail{min-height:4.65em}.block .kicker{margin-bottom:13px}.two{gap:27px}h3{font-size:1.55rem}}
 @media(max-width:370px){.bar b{font-size:.76rem}.bar span{font-size:.78rem}h1{font-size:3rem}header nav a:first-child{display:none}.box{width:91%}.actions{font-size:.95rem}.pair{align-items:start}}
+#research{border-bottom:1px solid var(--rule)}.research-results .copy{margin:16px 0 12px}.research-results td strong{color:var(--teal)}.research-results .note{margin-top:18px}
 </style>
 </head>
 <body>
 <a class="skip" href="#case" data-vi="Đến ví dụ đối soát">Skip to example</a>
 <header class="dark"><div class="box">
 <a class="logo" href="#top" aria-label="Kunneaa"><svg width="36" height="30" viewBox="0 0 36 30" aria-hidden="true"><path fill="#87e4d0" d="M0 9h7v20H0zM9 5h7v4H9zM18 1h7v4h-7z"/><path fill="#ffc278" d="M27 5h7v6h-7z"/><path fill="#fff" d="M27 13h7v16h-7z"/></svg>Kunneaa</a>
-<nav><a href="#work" data-vi="Dự án ERP">ERP work</a><a class="desk" href="#projects" data-vi="Dự án khác">Projects</a><a href="https://www.linkedin.com/in/kunne/">LinkedIn</a><button type="button" id="lang" aria-label="Tiếng Việt">VI</button></nav>
+<nav><a href="#work" data-vi="Dự án ERP">ERP work</a><a class="desk" href="#research" data-vi="Nghiên cứu">Research</a><a href="https://www.linkedin.com/in/kunne/">LinkedIn</a><button type="button" id="lang" aria-label="Tiếng Việt">VI</button></nav>
 </div></header>
 <main id="top">
 <section class="dark"><div class="hero box">
@@ -90,10 +91,25 @@ footer .box{padding-block:52px;gap:28px;flex-wrap:wrap}footer p{color:#c4dcd9;ma
 <details><summary data-vi="Vì sao nợ quá hạn tăng trong tuần?">Why did overdue receivables rise this week?</summary><p data-vi="Tôi so sánh dư nợ từng khách ở hai ngày chốt, tách hóa đơn mới, khoản đã thu và số dư vừa chuyển sang nhóm tuổi nợ cao hơn. Nhờ vậy có thể nhận ra khi nợ cũ quá hạn dù khách không mua thêm.">I compared customer balances seven days apart and separated new invoices, collections and balances moving into older aging buckets. An existing invoice can cross an overdue threshold even when the customer makes no new purchase.</p></details>
 <details><summary data-vi="Vì sao công nợ phải trả lệch sổ cái?">Why do payables differ from the general ledger?</summary><p data-vi="Tôi tính lại số dư nhà cung cấp tại ngày cuối tháng theo ngày ghi sổ. Sau khi tách các bút toán ghi thẳng vào sổ cái, tôi đánh dấu phần còn lệch để kế toán kiểm tra chứng từ.">I rebuilt month-end vendor balances by posting date, isolated entries posted directly to the general ledger and flagged the remaining difference for review.</p></details>
 </div></div></section>
-<section id="projects" class="box block"><p class="kicker" data-vi="Dự án và thành tích">Projects &amp; recognition</p><h2 data-vi="Ngoài báo cáo ERP">Beyond ERP reporting</h2>
+<section class="box block two" id="research">
+<div><p class="kicker" data-vi="Nghiên cứu hệ gợi ý">Recommender systems research</p>
+<h2 data-vi="Bài báo nào nên có trong danh sách đọc?">Which papers belong on the reading list?</h2>
+<p class="copy" data-vi="Nhóm tôi nghiên cứu cách chọn bài cho một người đọc đã đánh giá 2.494 bài báo. Tôi phụ trách kết hợp dự đoán của năm mô hình mã hóa tiêu đề, xây dựng quy tắc sàng lọc Science và kiểm tra kết quả.">Our team studied how to recommend papers to a reader with 2,494 prior ratings. I averaged predictions from five title encoders, worked on the Science screening rule and checked the final predictions.</p>
+<div class="links"><a href="https://github.com/Kunneaa/data-mining" data-vi="Kiểm tra bằng Python">Verify with Python</a><a href="https://github.com/Kunneaa/data-mining/blob/main/REPORT.md#55-submission-record" data-vi="Đọc nghiên cứu">Read the study</a></div>
+</div>
+<div class="research-results">
+<h3 data-vi="Hai danh sách, cùng 264 bài đầu">Two lists, the same first 264 papers</h3>
+<p class="copy" data-vi="Chúng tôi giữ nguyên mô hình xếp hạng và thay quy tắc chọn bài. Mỗi cách chọn 346 trong 596 bài. Hai danh sách có 331 bài chung và bắt đầu khác nhau ở vị trí 265.">We held the ranking model fixed and changed the screening rule. Each method kept 346 of 596 candidates. The lists shared 331 papers and first differed at rank 265.</p>
+<table><thead><tr><th data-vi="Phương pháp">Method</th><th data-vi="Đánh giá nội bộ">Local score</th><th data-vi="Kiểm định">Held-out score</th></tr></thead><tbody>
+<tr><th>AVG5S</th><td><strong>0.6196</strong></td><td>0.64451</td></tr>
+<tr><th>Science</th><td>0.6164</td><td><strong>0.64747</strong></td></tr>
+</tbody></table>
+<p class="note" data-vi="Điểm kết hợp độ liên quan và độ bao phủ. AVG5S dẫn đầu khi đánh giá nội bộ. Science vượt lên trên 298 bài kiểm định. Cần thử thêm với người đọc và bộ bài báo khác để biết kết quả có lặp lại hay không.">The score balances relevance and coverage. AVG5S led locally. Science led on 298 held-out papers. We would need more readers and new papers to know whether the pattern holds.</p>
+</div></section>
+<section id="projects" class="box block"><p class="kicker" data-vi="Dự án và thành tích">Projects &amp; recognition</p><h2 data-vi="Dự báo và nghiên cứu định lượng">Forecasting &amp; quantitative research</h2>
 <div class="showcase">
 <article class="row"><h3 data-vi="Dự báo bán lẻ">Retail forecasting</h3><p data-vi="Tôi tách phần đánh giá dự báo bảy ngày khỏi phần theo dõi hết hàng. Bản xem công khai tái hiện bố cục 56 thành phần trên năm trang Power BI.">I separated seven-day forecast evaluation from stockout monitoring. Explore the layout of 56 components across five Power BI pages.</p><a href="https://kunneaa.github.io/power-bi-report-map/#page-3" data-vi="Xem bố cục">Explore report</a></article>
-<article class="row"><h3 data-vi="Xếp hạng bài báo">Paper ranking</h3><p data-vi="Nhóm tôi xếp hạng 596 bài báo theo sở thích của một nhà nghiên cứu và đứng thứ 9 trong 28 đội ở cuộc thi của môn khai phá dữ liệu.">My team ranked 596 papers for one researcher and placed 9th of 28 teams in a data mining course competition.</p><a href="https://github.com/Kunneaa/data-mining/blob/main/REPORT.md#55-submission-record" data-vi="Đọc báo cáo">Read analysis</a></article>
+
 <article class="row"><h3>WorldQuant Challenge</h3><p data-vi="Tôi đạt hạng Gold trên WorldQuant BRAIN vào tháng 12/2026 trong quá trình nghiên cứu định lượng độc lập.">I reached Gold Level on WorldQuant BRAIN in December 2026 through independent quantitative research.</p><a href="https://github.com/Kunneaa/Kunneaa/blob/main/assets/worldquant-challenge-gold.pdf" data-vi="Xem chứng chỉ">View certificate</a></article>
 </div></section>
 </main>

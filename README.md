@@ -22,7 +22,7 @@ I also checked for duplicate keys and unmatched records during refresh. Across r
 ### Other analytics projects
 
 - **[Retail forecasting](https://kunneaa.github.io/power-bi-report-map/#page-3)** · I separated seven-day forecast evaluation from stockout monitoring so that a day with limited supply is visible when reviewing sales. My [layout extractor](https://github.com/Kunneaa/power-bi-report-map) maps 56 components across five Power BI pages.
-- **[Research paper ranking](https://github.com/Kunneaa/data-mining)** · Our team ranked 596 papers for one researcher and placed **9th of 28 teams** in a course competition. Our [validation report](https://github.com/Kunneaa/data-mining/blob/main/REPORT.md#55-submission-record) explains how changing the inclusion rule affected the result.
+- **[Personalized paper recommendation](https://github.com/Kunneaa/data-mining)** · Can a screening rule change the result even if the top recommendations stay the same? I worked on averaging five title encoders, the Science screening rule and prediction checks. Our two lists of 346 papers agreed through rank 264, yet the stronger method on local data fell behind on the held-out split. [Compare the two lists](https://kunneaa.github.io/Kunneaa/#research).
 - **Quantitative research** · I reached **Gold Level in the WorldQuant Challenge** on WorldQuant BRAIN in December 2026. [View my certificate](assets/worldquant-challenge-gold.pdf).
 
 <details>
