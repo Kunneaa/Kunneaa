@@ -72,10 +72,19 @@ class PublishedProfile(unittest.TestCase):
         unmatched = query.replace("SELECT 'INV-02', 'cash'", "SELECT 'INV-03', 'cash'")
         self.assertEqual(db.execute(unmatched).fetchone()[-1], 2)
 
+    def test_interactive_portfolio(self):
+        page = Path("docs/index.html").read_text()
+        self.assertEqual(page.count('class="bar"'), 5)
+        for anchor in re.findall(r'href="#([^"]+)"', page):
+            self.assertIn(f'id="{anchor}"', page)
+        for resource in re.findall(r'https://github.com/Kunneaa/Kunneaa/blob/main/([^"]+)"', page):
+            self.assertTrue(Path(resource).is_file(), resource)
+        self.assertTrue(Path("docs/preview.png").is_file())
+
     def test_files(self):
         files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
         allow = {"Engineering-checks.md", "README.md", "checks.json", "test_portfolio.py", ".gitignore",
                  ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py",
                  "assets/worldquant-challenge-gold.pdf", "assets/erp-reconciliation.pdf",
-                 "examples/sales-to-receivables.sql"}
+                 "examples/sales-to-receivables.sql", "docs/index.html", "docs/preview.png"}
         self.assertFalse(set(files) - allow)
