@@ -1,57 +1,36 @@
-[![Nguyen Tran Gia Bao · Business Intelligence and Data Analytics · Original Power BI overview layout](assets/portfolio.png)](https://kunneaa.github.io/power-bi-report-map/)
+[![Nguyen Tran Gia Bao · ERP and data analytics · Dynamics NAV, SQL Server, Power BI and Python](assets/portfolio.png)](assets/erp-reconciliation.pdf)
 
-[**Explore my Power BI report ↗**](https://kunneaa.github.io/power-bi-report-map/) &nbsp; · &nbsp; [Layout extractor](https://github.com/Kunneaa/power-bi-report-map) &nbsp; · &nbsp; [Engineering checks](#engineering-checks) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kunne/)
+[**ERP case study (PDF)**](assets/erp-reconciliation.pdf) · [SQL example](examples/sales-to-receivables.sql) · [Power BI report map](https://kunneaa.github.io/power-bi-report-map/) · [LinkedIn](https://www.linkedin.com/in/kunne/)
 
-I’m Bao, a Computer Science student at HCMUT. I build SQL Server models, Power BI reports and Python pipelines for sales, inventory and finance. I want to know whether a number ties back to the ledger and whether it stays the same after a second refresh.
+I’m Bao, a Computer Science student at HCMUT. I use SQL Server, Python and Power BI to answer questions that come up at month-end. When two reports disagree, I trace the difference back to the transactions and the rules each team uses.
 
-### Inside a five-page retail report
+### ERP analytics with Microsoft Dynamics NAV
 
-[Open the forecast page](https://kunneaa.github.io/power-bi-report-map/#page-3) and inspect the filters above the chart. They keep the forecast origin, target population and model comparison in context. The viewer maps **56 components** from my original Power BI project. It shows the layout and the reasoning behind it while keeping the data and formulas private.
+I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I wrote SQL queries against read-only ERP data, built shared KPI definitions and added Python checks that compare each report with its source ledgers.
 
-### Selected projects
-
-| Project | What I built and checked |
+| Question from the business | How I handled it |
 | --- | --- |
-| [ERP reporting](#erp-reporting) | Four Power BI reports with checks against their source ledgers. |
-| [Retail forecasting](#retail-forecasting) | A five-page Power BI project that separates observed sales, forecast evaluation and stockout monitoring. |
-| [Sales activity](#sales-activity) | A monthly refresh pipeline that handles overlapping exports and time zones. |
-| [Trade analytics](#trade-analytics) | Unit normalization and a review process for ambiguous import and export records. |
-| [Telecom churn](#telecom-churn) | A configurable feature pipeline for a team machine learning project. |
+| Why do Sales and Finance report different sales totals? | I reconciled invoice lines and credit memos to the customer ledger by posting month. The reconciliation separates non-item charges, tax and cash transactions from credit sales. |
+| Can a customer reassignment change last quarter’s results? | I credited sales to the salesperson on the posted document. For collections, I routed open balances to the person currently responsible for the account. |
+| How much stock actually moved between warehouses? | A transfer through an in-transit location creates multiple ledger entries. I counted the outbound movement at the source warehouse once, then reconciled stock balances separately. |
+| Why does the vendor ledger differ from the general ledger? | I calculated payables as of each month-end, isolated direct general ledger postings and flagged any remaining difference for review. |
 
-### Code you can open
+I also checked for duplicate keys and unmatched records during refresh. Across reports, I compared shared measures such as open orders and cost of goods sold. Each Power BI report shows the latest reconciliation status.
 
-The repositories behind the projects above are private. These four are public.
+**Try the [SQL example](examples/sales-to-receivables.sql).** Run it in SQLite without loading any data. In this fictional month, net item sales of USD 1,200 reconcile to credit sales of USD 1,045. Change the two entries described at the bottom of the query. The total still matches, but the check catches both errors. The [one-page walkthrough](assets/erp-reconciliation.pdf) shows the calculation. Company records and internal queries remain private.
 
-| Repository | What it does |
-| --- | --- |
-| [Paper reading priority](https://github.com/Kunneaa/data-mining) | Ranks 596 papers for one researcher with association rules, clustering and supervised learning. Our team placed 9th of 28. |
-| [Vietnamese video search](https://github.com/Kunneaa/vietnamese-video-search) | Finds video frames from Vietnamese text and keeps the subtitle timing. Built with FAISS, FastAPI and React. |
-| [Risk-aware path planning](https://github.com/Kunneaa/risk-aware-path-planning) | Shows how predicted driving behavior changes a risk map and the path an A* planner chooses in simulation. |
-| [Power BI report map](https://github.com/Kunneaa/power-bi-report-map) | Extracts the layout of my retail report into an interactive page. |
+### Other analytics projects
 
-### ERP reporting
+- **[Retail forecasting](https://kunneaa.github.io/power-bi-report-map/#page-3)** · I separated seven-day forecast evaluation from stockout monitoring so that a day with limited supply is visible when reviewing sales. My [layout extractor](https://github.com/Kunneaa/power-bi-report-map) maps 56 components across five Power BI pages.
+- **[Research paper ranking](https://github.com/Kunneaa/data-mining)** · Our team ranked 596 papers for one researcher and placed **9th of 28 teams** in a course competition. Our [validation report](https://github.com/Kunneaa/data-mining/blob/main/REPORT.md#55-submission-record) explains how changing the inclusion rule affected the result.
+- **Quantitative research** · I reached **Gold Level in the WorldQuant Challenge** on WorldQuant BRAIN in December 2026. [View my certificate](assets/worldquant-challenge-gold.pdf).
 
-I built separate Power BI reports for sales, inventory, accounts receivable and accounts payable. The reports share definitions for overlapping measures. I added checks against the source ledgers and across reports, so a discrepancy can be traced to the report that introduced it. The project catalog documents 16 implemented content pages across the four files.
-
-### Retail forecasting
-
-My FreshRetailNet-50K project connects a Python batch pipeline to a Power BI semantic model. The report separates what sold from what might have sold during a stockout. For forecast evaluation I keep the forecast origin, target date and evaluation population separate. That keeps totals from different populations out of the same comparison.
-
-### Sales activity
-
-I built a monthly workflow for Zoom call and message exports. It deduplicates overlapping files, rejects conflicting call IDs and assigns calls to the correct Pacific reporting month. Regression tests cover the 25-hour daylight-saving day and a failed refresh that must leave the last usable report intact.
-
-### Trade analytics
-
-Before comparing shipment prices, I check whether the source unit describes a weight or a package count. I built conversion checks and a review path for uncertain product matches. The dashboard tests cover rendering, keyboard navigation and unit labels.
-
-### Telecom churn
-
-In a team project, I handled data exploration, preprocessing, the configurable pipeline, the notebook and feature experiments. I compared imputation, encoding, scaling, dimensionality reduction and feature selection. The team kept a separate holdout for final evaluation.
+<details>
+<summary>More projects and engineering checks</summary>
 
 ### Engineering checks
 
-I ran the test suites on local checkouts. The figures below measure software test coverage, so they say nothing about sales performance or forecast accuracy.
+I tested how the sales activity pipeline handles overlapping exports, how the trade analytics workflow handles incompatible units, and when the telecom churn pipeline reports holdout metrics. These are local software test results from December 2026. Coverage measures code exercised by tests.
 
 | Project | Passing tests | Coverage |
 | --- | ---: | ---: |
@@ -61,6 +40,6 @@ I ran the test suites on local checkouts. The figures below measure software tes
 | Trade analytics | 1,856 | 93.19% |
 | Telecom churn | 95 | 99.25% |
 
-[Check summary](checks.json) · [Public report viewer tests](https://github.com/Kunneaa/power-bi-report-map/actions)
+[Check summary](checks.json) · [Five test cases](Engineering-checks.md) · [Vietnamese video search](https://github.com/Kunneaa/vietnamese-video-search) · [Risk-aware path planning](https://github.com/Kunneaa/risk-aware-path-planning)
 
-[Read five test cases from my projects](Engineering-checks.md) · How I checked holdout reporting, subtitle matching, catalog updates, path costs and physics answers.
+</details>

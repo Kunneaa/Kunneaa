@@ -1,5 +1,7 @@
 """Keep the public surface limited to the reviewed profile and structural evidence."""
+import hashlib
 import json
+import sqlite3
 from validate import validate
 import re
 import subprocess
@@ -52,8 +54,28 @@ class PublishedProfile(unittest.TestCase):
             elif not target.startswith("https://"):
                 self.assertTrue(Path(target).is_file(), target)
 
+    def test_certificate(self):
+        certificate = Path("assets/worldquant-challenge-gold.pdf").read_bytes()
+        self.assertEqual(
+            hashlib.sha256(certificate).hexdigest(),
+            "11cd1c8ac313e59421bdc70189495576dcb74d7911da02da1e6f80829340c955",
+        )
+
+    def test_reconciliation(self):
+        query = Path("examples/sales-to-receivables.sql").read_text()
+        db = sqlite3.connect(":memory:")
+        self.addCleanup(db.close)
+        self.assertEqual(db.execute(query).fetchone(), (1200, 50, 125, 330, 1045, 1045, 0, 0))
+        # Two offsetting errors must survive the document-level check.
+        changed = query.replace("1155 UNION", "1154 UNION").replace(" -110\n", " -109\n")
+        self.assertEqual(db.execute(changed).fetchone()[-2:], (0, 2))
+        unmatched = query.replace("SELECT 'INV-02', 'cash'", "SELECT 'INV-03', 'cash'")
+        self.assertEqual(db.execute(unmatched).fetchone()[-1], 2)
+
     def test_files(self):
         files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
         allow = {"Engineering-checks.md", "README.md", "checks.json", "test_portfolio.py", ".gitignore",
-                 ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py"}
+                 ".github/workflows/quality.yml", "assets/portfolio.png", "validate.py",
+                 "assets/worldquant-challenge-gold.pdf", "assets/erp-reconciliation.pdf",
+                 "examples/sales-to-receivables.sql"}
         self.assertFalse(set(files) - allow)
