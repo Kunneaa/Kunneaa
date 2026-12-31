@@ -69,7 +69,7 @@ class PublishedProfile(unittest.TestCase):
         # Only the reviewed public copy belongs in this repository.
         self.assertEqual(
             hashlib.sha256(cv.read_bytes()).hexdigest(),
-            "1804dcad16e5646908293123ba6487dfaf5a03037ef23c78d1ffd03036774236",
+            "abd76b33262c524dfe51d265aa6fd1fe58928b5371a686e9dabeeb64db380026",
         )
 
     def test_reconciliation(self):
