@@ -18,7 +18,7 @@ For the retail study I forecast observed sales, including days with stockouts. I
 
 ### ERP analytics with Microsoft Dynamics NAV
 
-I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I queried Microsoft Dynamics NAV through SQL Server, defined shared KPIs in DAX and automated **13 accounts receivable checks** in Python. These cover month-end balances, aging and weekly changes in overdue invoices.
+At **2AE Ventures, a subsidiary of D&T Foods**, I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I queried Microsoft Dynamics NAV through SQL Server, defined shared KPIs in DAX and automated **13 accounts receivable checks** in Python. These cover month-end balances, aging and weekly changes in overdue invoices.
 
 | Question from the business | How I handled it |
 | --- | --- |
@@ -28,7 +28,7 @@ I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts R
 | How much stock actually moved between warehouses? | A transfer through an in-transit location creates multiple ledger entries. I counted the outbound movement at the source warehouse once, then reconciled stock balances separately. |
 | Why does the vendor ledger differ from the general ledger? | I calculated payables as of each month-end, isolated direct general ledger postings and flagged any remaining difference for review. |
 
-I also checked for duplicate keys and unmatched records during refresh. Across reports, I compared shared measures such as open orders and cost of goods sold. Each Power BI report shows the latest reconciliation status.
+I defined reporting metrics for purchasing, logistics and driver operations. I also checked for duplicate keys and unmatched records during refresh. Across reports, I compared shared measures such as open orders and cost of goods sold. Each Power BI report shows the latest reconciliation status.
 
 **[Try the reconciliation](https://kunneaa.github.io/Kunneaa/#case)** and introduce two offsetting errors. The total still matches, but the document check catches both. You can also run the [SQL example](examples/sales-to-receivables.sql) in SQLite or read the [one-page walkthrough](assets/erp-reconciliation.pdf). The example uses fictional data. Company records and internal queries remain private.
 
