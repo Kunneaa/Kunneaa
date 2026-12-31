@@ -10,7 +10,7 @@ I’m Bao, a **data analyst** and Computer Science student at HCMUT. I use SQL S
 | --- | --- | --- |
 | **Business analytics** · Can the month balance while individual invoices are wrong? | Yes. I check the ledger at both levels. In my SQL example, two offsetting errors leave the total unchanged and both documents get flagged. | [Try it](https://kunneaa.github.io/Kunneaa/#case) · [Run the SQL](examples/sales-to-receivables.sql) |
 | **Retail forecasting** · Which model should we use for next week’s sales? | Across 5,000 store–product pairs, LightGBM had **36.19% WAPE** on the held-out week, against 36.97% for ETS and 42.56% for a seasonal naïve forecast. When I gave large misses more weight, the winner changed in two earlier weeks. | [Compare five weeks](https://kunneaa.github.io/Kunneaa/#forecast) |
-| **Vietnam–US trade** · Can we compare two supplier prices per pound? | I helped standardize 57,336 customs records from 37 sources. I checked weight units and flagged unclear product descriptions before comparing prices. | [Trace a price](https://kunneaa.github.io/Kunneaa/#trade) |
+| **Vietnam–US trade** · Can we compare two supplier prices per pound? | Of 57,336 records from 37 sources, 15,091 covered Vietnam–US trade. I checked weight units and flagged unclear product descriptions before comparing prices. | [Trace a price](https://kunneaa.github.io/Kunneaa/#trade) |
 | **Recommender systems** · Can a screening rule matter if the top 264 papers stay the same? | Our two lists first differed at rank 265. The rule that led locally fell behind on held-out data. I worked on combining five title encoders, screening and prediction checks. | [Reproduce the comparison](https://github.com/Kunneaa/data-mining) · [Results](https://kunneaa.github.io/Kunneaa/#research) |
 | **Quantitative research** · How much confidence should I put in the best backtest? | I built Python checks for trading costs, turnover and the number of correlated trials. I reached **Gold Level in the WorldQuant Challenge** in December 2026. | [Research notes](https://kunneaa.github.io/Kunneaa/#quant) · [Certificate](assets/worldquant-challenge-gold.pdf) |
 
@@ -18,7 +18,7 @@ For the retail study I forecast observed sales, including days with stockouts. I
 
 ### ERP analytics with Microsoft Dynamics NAV
 
-At **2AE Ventures**, I built **four Power BI reports with 16 pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I queried Microsoft Dynamics NAV through SQL Server, defined shared KPIs in DAX and automated **13 accounts receivable checks** in Python. These cover month-end balances, aging and weekly changes in overdue invoices.
+At **2AE Ventures**, I built **four Power BI reports with 16 core pages** for Sales, Inventory, Accounts Receivable and Accounts Payable. I queried Microsoft Dynamics NAV through SQL Server, defined shared KPIs in DAX and automated **13 accounts receivable checks** in Python. These cover month-end balances, aging and weekly changes in overdue invoices.
 
 | Question from the business | How I handled it |
 | --- | --- |
